@@ -1,0 +1,50 @@
+{
+  "name": "excel-academy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "app",
+    "backend"
+  ],
+  "description": "Learn every Excel function the way Microsoft classifies them — Arabic + English, with a real formula engine, embedded video lessons and auto-graded exercises.",
+  "scripts": {
+    "dev": "npm --workspace app run dev",
+    "api": "npm --workspace backend start",
+    "serve:site": "python3 -m http.server 8081 --directory docs",
+    "preview": "npm --workspace app run preview",
+    "build": "npm --workspace app run build",
+    "build:css": "node tools/compile_css.mjs",
+    "build:site": "python3 tools/seedgen/build_site.py",
+    "public": "node tools/sync_app_public.mjs",
+    "build:all": "npm run build:css && npm run build:site && npm run build && npm run public",
+    "datasets": "python3 tools/seedgen/ds.py",
+    "golden": "node tools/tests/mkgolden.mjs",
+    "refresh": "node tools/refetch_ms_catalog.mjs && python3 tools/seedgen/build_catalog.py && node tools/tests/mkgolden.mjs && python3 tools/seedgen/build_seed.py && npm run build:all",
+    "check": "python3 tools/seedgen/build_site.py --check",
+    "test": "bash tools/run_tests.sh",
+    "test:quick": "bash tools/run_tests.sh --quick",
+    "test:catalog": "node tools/tests/catalog.test.mjs",
+    "test:engine": "node tools/tests/engine.test.mjs",
+    "test:data": "node tools/tests/datasets.test.mjs",
+    "test:content": "node tools/tests/core.test.mjs",
+    "test:site": "node tools/tests/smoke.test.mjs",
+    "test:app": "node tools/tests/react.test.mjs",
+    "test:api": "node backend/tests/api.test.mjs",
+    "test:all": "npm run test:quick && npm run test:site && npm run test:app && npm run test:api",
+    "verify": "npm run check && npm test",
+    "package": "python3 scripts/package_zip.py",
+    "package:site": "python3 scripts/package_zip.py --site-only",
+    "package:parts": "python3 scripts/package_zip.py --split ../upload-parts"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}

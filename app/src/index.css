@@ -1,0 +1,5 @@
+/* The shared design system lives one level up and is the single stylesheet for
+   both products: app/tailwind.css → compiled by tools/compile_css.mjs for the
+   dependency-free Pages build, imported here for React. Keep in sync by running:
+     npm run build:css */
+@import "../tailwind.css";

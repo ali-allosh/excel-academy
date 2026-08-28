@@ -1,0 +1,568 @@
+{
+ "excelisfun xlookup": [
+  {
+   "id": "WO6Kjba5EPc",
+   "title": "Excel XLOOKUP Function â Comprehensive Lessons â 27 Examples - Excel Magic Trick 1600",
+   "channel": "excelisfun",
+   "dur": "25:02"
+  },
+  {
+   "id": "iJj4rYhlzmo",
+   "title": "Excel 365 Basics 06: XLOOKUP, FILTER, XMATCH, LOOKUP, SWITCH Functions to Solve Any Lookup Task!",
+   "channel": "excelisfun",
+   "dur": "49:21"
+  },
+  {
+   "id": "V0vvKFC1wc4",
+   "title": "All Important Excel Lookup Formulas: Excel Worksheet, Power Query & DAX â 28 Examples! - 365 MECS 08",
+   "channel": "excelisfun",
+   "dur": "1:18:51"
+  },
+  {
+   "id": "txK0C6SkaMg",
+   "title": "Xlookup In Excel: Explained In 3 Minutes",
+   "channel": "Excel Campus - Jon",
+   "dur": "3:33"
+  },
+  {
+   "id": "y5H6Yi3V4cw",
+   "title": "How to Use XLOOKUP in Excel â Step-by-Step Tutorial for Beginners",
+   "channel": "Kevin Stratvert",
+   "dur": "8:18"
+  },
+  {
+   "id": "6swxi4p5M-w",
+   "title": "Excel XLOOKUP Function with Three Lookup Values?â- Excel Magic Trick 1601",
+   "channel": "excelisfun",
+   "dur": "4:14"
+  }
+ ],
+ "excelisfun vlookup": [
+  {
+   "id": "zqFE6uIJ65s",
+   "title": "Excel Basics 14: Excel VLOOKUP Function Made Easy! 9 Examples to Make Your Job Easier!",
+   "channel": "excelisfun",
+   "dur": "40:08"
+  },
+  {
+   "id": "xIynD1gFOLo",
+   "title": "VLOOKUP in Excel | Step-by-Step Tutorial for Beginners",
+   "channel": "Kevin Stratvert",
+   "dur": "5:43"
+  },
+  {
+   "id": "-hJxIMBbmZY",
+   "title": "Excel VLOOKUP Function - All You Need To Know",
+   "channel": "excelisfun",
+   "dur": "1:08:03"
+  },
+  {
+   "id": "LdhLAa-Vqmg",
+   "title": "Mysteries of VLOOKUP Function Revealed! 15 Amazing Examples! (Excel Magic Trick 1514)",
+   "channel": "excelisfun",
+   "dur": "1:09:27"
+  },
+  {
+   "id": "v5l82vjuMpY",
+   "title": "Excel For Accountants: VLOOKUP & PivotTables Complete Lessons: Basic to Advanced: CWU Seminar",
+   "channel": "excelisfun",
+   "dur": "1:32:45"
+  },
+  {
+   "id": "GZX2iXfqALs",
+   "title": "Excel Basics #23: VLOOKUP function formula",
+   "channel": "excelisfun",
+   "dur": "8:14"
+  }
+ ],
+ "excelisfun filter function": [
+  {
+   "id": "defeWeg_G4k",
+   "title": "FILTER function AND Logical Test made Easy with BYROW & AND functions! Excel Magic Trick 1912",
+   "channel": "excelisfun",
+   "dur": "12:11"
+  },
+  {
+   "id": "wQT3vbNpETc",
+   "title": "MSPTDA 19: CALCULATE DAX Function & Filter Context & ALLSELECTED & KEEPFILTERS (50 Examples)",
+   "channel": "excelisfun",
+   "dur": "1:48:28"
+  },
+  {
+   "id": "ILh5ytRIwz8",
+   "title": "Amazing BYROW Function in FILTER Function Make Dynamic Filtering by OR Logical Test Easy! EMT 1913",
+   "channel": "excelisfun",
+   "dur": "10:16"
+  },
+  {
+   "id": "1mHAVptUKAk",
+   "title": "How To Use Excel FILTER Function With Multiple Criteria & Return Only the Columns You Need",
+   "channel": "Leila Gharani",
+   "dur": "9:52"
+  },
+  {
+   "id": "dha1T7mrFbY",
+   "title": "FILTER Function to Create Sub Table from Master Table. Data Validation Too! Excel Magic Trick 1842",
+   "channel": "excelisfun",
+   "dur": "3:33"
+  },
+  {
+   "id": "PiCXNI2ZrkQ",
+   "title": "Master the FILTER Formula in Excel (Beginner to Pro)",
+   "channel": "Kenji Explains",
+   "dur": "10:42"
+  }
+ ],
+ "excelisfun sumifs": [
+  {
+   "id": "r7jbrNjbp68",
+   "title": "Excel 365 Basics #2: SUMIFS, COUNTIFS, COUNT, COUNTA, ROWS, SUM & IF Functions to Add & Count",
+   "channel": "excelisfun",
+   "dur": "52:01"
+  },
+  {
+   "id": "uGNdFW_3NnY",
+   "title": "Excel Basics 4: PivotTables & SUMIFS Function to Create Summary Reports (Intro Excel #4)",
+   "channel": "excelisfun",
+   "dur": "33:26"
+  },
+  {
+   "id": "Pw54WUA609w",
+   "title": "Excel Basics 19: SUMIFS, COUNTIFS, AVERAGEIFS, functions calculations w 1 or more Criteria",
+   "channel": "excelisfun",
+   "dur": "35:16"
+  },
+  {
+   "id": "jPajIyavh_0",
+   "title": "The Excel SUMIFS Function",
+   "channel": "Technology for Teachers and Students",
+   "dur": "6:12"
+  },
+  {
+   "id": "OpNnMH6iY4A",
+   "title": "SUMIF Function in Excel Tutorial",
+   "channel": "Kevin Stratvert",
+   "dur": "11:27"
+  },
+  {
+   "id": "AZuBNWMh7VM",
+   "title": "How to Use SUMIFS, COUNTIFS and AVERAGEIFS in Excel (Multiple Criteria)",
+   "channel": "Leila Gharani",
+   "dur": "14:04"
+  }
+ ],
+ "excelisfun iferror": [
+  {
+   "id": "dJrC7W8QiXs",
+   "title": "Excel Magic Trick 1029: DON'T Use IFERROR, Use IF and Logical Test If Possible...",
+   "channel": "excelisfun",
+   "dur": "5:13"
+  },
+  {
+   "id": "Kh06qSkB2WE",
+   "title": "The Excel IFERROR Function: Clean up Your Excel Errors",
+   "channel": "Technology for Teachers and Students",
+   "dur": "6:18"
+  },
+  {
+   "id": "cRmEVw89FUE",
+   "title": "Excel 365 Basics #5: IF Function & Logical Tests IFS, IFNA, OR, AND, NOT, ISNUMBER Functions More",
+   "channel": "excelisfun",
+   "dur": "46:45"
+  },
+  {
+   "id": "pABOq2bky-A",
+   "title": "Excel Magic Trick 398: VLOOKUP with Two Lookup Values (IFERROR function also) 2 lookup values",
+   "channel": "excelisfun",
+   "dur": "4:54"
+  },
+  {
+   "id": "uBU0F_bElXc",
+   "title": "Excel Magic Trick 333: #DIV/0! Error IF & ISERROR or IFERROR functions",
+   "channel": "excelisfun",
+   "dur": "4:46"
+  },
+  {
+   "id": "USmQfUJbmwM",
+   "title": "Excel - IFERROR Function",
+   "channel": "Chris Menard",
+   "dur": "2:09"
+  }
+ ],
+ "excelisfun textjoin": [
+  {
+   "id": "rHBYWTKNVCk",
+   "title": "Excel Magic Trick 1308: Concatenate Items in Rows & Columns from Two-Way Table with TEXTJOIN",
+   "channel": "excelisfun",
+   "dur": "2:26"
+  },
+  {
+   "id": "WYr_xYeYBFY",
+   "title": "TEXTJOIN & TEXT Functions working on Multiple Rows or Columns (DOLLAR Function too) EMT 1614",
+   "channel": "excelisfun",
+   "dur": "4:41"
+  },
+  {
+   "id": "6ElUchkOoUQ",
+   "title": "Why You NEED the TEXTJOIN Function in Excel (Game-Changer!)",
+   "channel": "Excel University",
+   "dur": "4:46"
+  },
+  {
+   "id": "ISA4sODa8BE",
+   "title": "TEXTJOIN & MID? LEFT, 2 MID, RIGHT? Excel Formulas to Insert Dashes into Text Excel Magic Trick 1637",
+   "channel": "excelisfun",
+   "dur": "3:32"
+  },
+  {
+   "id": "UaGuoOqO__E",
+   "title": "Join text items in a cell using TEXTJOIN or ARRAYTOTEXT functions. Excel Magic Trick 1741",
+   "channel": "excelisfun",
+   "dur": "2:43"
+  },
+  {
+   "id": "oseoa_2OYqg",
+   "title": "Excel Magic Trick 1282: Lookup And Return Multiple Items to a Single Cell: TEXTJOIN Function",
+   "channel": "excelisfun",
+   "dur": "5:12"
+  }
+ ],
+ "excelisfun eomonth networkdays": [
+  {
+   "id": "4dpclP9DkE4",
+   "title": "Use EDATE, EOMONTH, and NETWORKDAYS in Excel",
+   "channel": "Six Minutes. Smarter.",
+   "dur": "5:01"
+  },
+  {
+   "id": "DUg_C51Kyoo",
+   "title": "Excel Magic Trick 437: NETWORKDAYS Function for Counting Workdays",
+   "channel": "excelisfun",
+   "dur": "1:45"
+  },
+  {
+   "id": "7vfA42C6ODA",
+   "title": "Excel 365 Basics #4: Date & Time Formulas, Functions & Formatting: All The Basics You Need to Know",
+   "channel": "excelisfun",
+   "dur": "42:28"
+  },
+  {
+   "id": "Nj60n8DiZL4",
+   "title": "Excel Magic Trick 1266: NETWORKDAYS.INTL: Each Employee has Different Weekend Schedule?",
+   "channel": "excelisfun",
+   "dur": "4:50"
+  },
+  {
+   "id": "yj5u1C4UMHs",
+   "title": "Mr Excel excelisfun Trick 138: NETWORKDAYS.INTL Amazing New \"Any Weekend\" Argumnet",
+   "channel": "excelisfun",
+   "dur": "7:52"
+  },
+  {
+   "id": "0ajwO2hrNww",
+   "title": "Excel Magic Trick 1265: NETWORKDAYS.INTL Function: Calculate Net Workdays (8 examples)",
+   "channel": "excelisfun",
+   "dur": "7:53"
+  }
+ ],
+ "excelisfun pmt": [
+  {
+   "id": "Rbkbr89cuHo",
+   "title": "MSPTDA 15: Comprehensive Introduction to Excel Power Pivot, DAX Formulas and DAX Functions",
+   "channel": "excelisfun",
+   "dur": "2:04:00"
+  },
+  {
+   "id": "AUYagm4ZA7M",
+   "title": "M 365 Excel Worksheet Formulas & Models â Everything You Ever Wanted To Know -  365 MECS 03",
+   "channel": "excelisfun",
+   "dur": "1:11:13"
+  },
+  {
+   "id": "DtdadmtCe2w",
+   "title": "How to Calculate Monthly Payments in Excel with PMT Function",
+   "channel": "Excel University",
+   "dur": "4:16"
+  },
+  {
+   "id": "ulQrEzbCD1g",
+   "title": "Excel & Business Math 45: Future Value, Present Value and Periodic Payments for Annuities",
+   "channel": "excelisfun",
+   "dur": "51:23"
+  }
+ ],
+ "excelisfun iserror": [
+  {
+   "id": "dgBAZf19Td8",
+   "title": "How to Use Excelâs IFERROR & ISERROR Functionsâ¦In Three Minutes",
+   "channel": "ExcelSmith",
+   "dur": "3:02"
+  },
+  {
+   "id": "uBU0F_bElXc",
+   "title": "Excel Magic Trick 333: #DIV/0! Error IF & ISERROR or IFERROR functions",
+   "channel": "excelisfun",
+   "dur": "4:46"
+  },
+  {
+   "id": "jxjRZTNtc7Y",
+   "title": "Mr Excel & excelisfun Trick 18: IF function with FIND SEARCH AND OR ISERROR & ISNUMBER functions",
+   "channel": "excelisfun",
+   "dur": "8:04"
+  },
+  {
+   "id": "H41oy8rAFmw",
+   "title": "Excel How To: ISERROR Function",
+   "channel": "Excel How To",
+   "dur": "4:45"
+  },
+  {
+   "id": "Lax2x-marRU",
+   "title": "Excel Magic Trick #114: GetPivotData ISERROR and IF function",
+   "channel": "excelisfun",
+   "dur": "4:42"
+  },
+  {
+   "id": "3IXB7xufxEE",
+   "title": "ISERROR Function in Excel | IF + ISERROR + VLOOKUP",
+   "channel": "Office Productivity Hub",
+   "dur": "4:21"
+  }
+ ],
+ "khaledshaaban vlookup": [
+  {
+   "id": "8laiZ5jcc2I",
+   "title": "Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ Vlookup",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "9:41"
+  },
+  {
+   "id": "BhsgrjJPwU0",
+   "title": "Master VLOOKUP and HLOOKUP: Key Differences Explained | Excel Training with Khaled Shaaban",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "9:20"
+  },
+  {
+   "id": "fgXD4XDO1dk",
+   "title": "28 - ÙÙØ±Ø³ Excel ÙÙ Ø§ÙØ¨Ø¯Ø§ÙÙ ÙÙØ§Ø­ØªØ±Ø§Ù |  Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ VLOOKUP Ø®Ø·ÙØ© Ø¨Ø®Ø·ÙØ© | Ø£ÙÙÙ Ø",
+   "channel": "",
+   "dur": ""
+  },
+  {
+   "id": "YOLk4TQCIyA",
+   "title": "Ø´Ø±Ø­ Ø¯Ø§ÙØ© VLOOKUP ÙÙÙØªÙØ¯ÙÙÙ Ø¨Ø§ÙÙØºÙ Ø§ÙØ¹Ø±Ø¨ÙÙ | How To Use The VLOOKUP Formula In Excel",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "10:38"
+  },
+  {
+   "id": "OrXtAta_It8",
+   "title": "An Amazing Excel Shortcut to Copy Data from Column to Column | Learn Excel with Khaled Shaaban",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "3:26"
+  },
+  {
+   "id": "GIVeqAEY1pg",
+   "title": "Ø£ÙÙ Ø®Ø·ÙØ© ÙÙ ÙÙ ØªØ¹ÙÙ Ø§ÙÙØºØ© Ø§ÙØ¥ÙØ¬ÙÙØ²ÙØ© ÙÙ Ø§ÙØµÙØ±",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "4:13"
+  }
+ ],
+ "khaledshaaban دالة IF": [
+  {
+   "id": "sEpn05z18gw",
+   "title": "25 - ÙÙØ±Ø³ Excel ÙÙ Ø§ÙØ¨Ø¯Ø§ÙÙ ÙÙØ§Ø­ØªØ±Ø§Ù : Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙØ© IF Ø¨Ø³ÙÙÙØ©",
+   "channel": "",
+   "dur": ""
+  },
+  {
+   "id": "E6sLHXH-iPI",
+   "title": "Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ IFS ÙÙ Ø§ÙØ§ÙØ³ÙÙ ÙØ§Ø²Ù ØªØ¹Ø±ÙÙØ§",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "7:08"
+  },
+  {
+   "id": "hri3449SQpE",
+   "title": "Explain the SUMIF function in a simple and easy way Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ SUMIF",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "3:27"
+  },
+  {
+   "id": "Or_eZVnNwWY",
+   "title": "The most important function in Excel: An explanation of the IF function that will save you hours ...",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "11:47"
+  },
+  {
+   "id": "e6o7AtFVTHs",
+   "title": "Ø³ÙØ³ÙØ© ØªØ­ÙÙÙ Ø§ÙØ¨ÙØ§ÙØ§Øª Ø¨Ø§Ø³ØªØ®Ø¯Ø§Ù Excel | Ø§ÙØ¯ÙØ§Ù Ø§ÙØ´Ø±Ø·ÙØ© ÙÙ Excel â IF Ù COUNTIF",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "9:22"
+  },
+  {
+   "id": "0FwJiSs-HsE",
+   "title": "16 - ÙÙØ±Ø³ Power BI ÙÙ Ø§ÙØ¨Ø¯Ø§ÙØ© ÙÙØ§Ø­ØªØ±Ø§Ù | Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ IF ÙÙ DAX ÙÙ Power BI",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "8:40"
+  }
+ ],
+ "khaledshaaban المصفوفات الديناميكية": [
+  {
+   "id": "4WDwcyX6wCQ",
+   "title": "Linear Combination, Span, Linear Independence ,Basis and Dimension Ø´Ø±Ø­",
+   "channel": "Ø§ÙØ£Ø³ØªØ§Ø° Ø­ÙØ§Ø¯ Ø§ÙØ³ÙÙØ§ÙÙ",
+   "dur": "1:10:54"
+  },
+  {
+   "id": "LL8NtfK9TiI",
+   "title": "Ø§ÙØ¯Ø­ÙØ­ - Ø§ÙÙØµÙÙÙØ©",
+   "channel": "AJ+ ÙØ¨Ø±ÙØª",
+   "dur": "9:29"
+  },
+  {
+   "id": "u4jZYQc333o",
+   "title": "Ø´Ø§ÙØ¯ ÙÙÙ ÙØªÙ Ø¥ÙØ´Ø§Ø¡ Ø§ÙÙØµÙÙÙØ§Øª Ù Ø§ÙÙØªØ¬ÙØ§Øª ÙÙÙ Ø§ÙØµÙØ± ÙÙ Ø¹Ø¬Ø§Ø¦Ø¨ Ø§ÙØ±ÙØ§Ø¶Ù",
+   "channel": "Mofaraka | ÙÙØ§Ø±ÙØ©",
+   "dur": "21:27"
+  },
+  {
+   "id": "AvqwKvl8rBs",
+   "title": "Ø¨Ø¯Ø§ÙØ© Ø§ÙÙØµÙÙÙØ§Øª ÙØªØ·ÙØ±ÙØ§ | ÙØ¸Ù Ø§ÙÙØ¹Ø§Ø¯ÙØ§Øª Ø§ÙØ®Ø·ÙØ©! ð¤ ð",
+   "channel": "Ø§ÙÙØµØ¨Ø§Ø­ Ø§ÙØ¹ÙÙÙ",
+   "dur": "11:53"
+  },
+  {
+   "id": "i8s5Gg0qtJQ",
+   "title": "Ø§ÙØ­ØµØ© 1 || Ø´Ø±Ø­ Ø¯Ø±Ø³ Ø§ÙÙØµÙÙÙØ§Øª - Ø§ÙØµÙ/Ø§ÙØ¹ÙÙØ¯/Ø§ÙØ±ØªØ¨Ø©/Ø§ÙØ¹ÙØ§ØµØ±  -  Ø§ÙØ£Ø³ØªØ§Ø° ",
+   "channel": "Ahmad Khalil | Ø±ÙØ§Ø¶ÙØ§Øª Ø®ÙÙÙÙÙ",
+   "dur": "30:38"
+  },
+  {
+   "id": "Qox70LEkUEo",
+   "title": "Ø±ÙØ§Ø¶ÙØ§Øª Ø§ÙØ¬Ø§ÙØ¹Ùð¥Ø¬Ø¨Ø±ð¥ Ø§ÙÙØµÙÙÙØ§Øª ð¥Ø§ÙÙØ­Ø§Ø¶Ø± Ø§ÙØ±Ø§Ø¨Ø¹Ù â¥ï¸ð¥ Ø§ÙØ¬Ø²Ø¡ Ø",
+   "channel": "Ø®Ø§ÙØ¯ Ø£Ø¨ÙØ´Ø¹ÙØ´Ø¹ _ØµØ§ÙØ¹ Ø§ÙØªØºÙÙØ± ",
+   "dur": "23:04"
+  }
+ ],
+ "khaledshaaban الدوال النصية": [
+  {
+   "id": "wHezWJamfFs",
+   "title": "Ø³ÙØ³ÙØ© Ø´Ø±Ø­ Ø¯ÙØ§Ù Ø§ÙØ§ÙØ³ÙÙ | Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙØ© MID ÙÙ Excel : ÙÙÙÙØ© Ø§Ø³ØªØ®Ø¯Ø§ÙÙØ§ ÙÙØ­ØµÙ",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "5:21"
+  },
+  {
+   "id": "RkExParNig8",
+   "title": "Ø§ÙØ¯Ø±Ø³ 16: Ø´Ø±Ø­ Ø§ÙØ¯ÙØ§Ù Ø§ÙÙØµÙØ© ÙÙ Ø¨Ø±ÙØ§ÙØ¬ Ø§ÙØ§ÙØ³Ù",
+   "channel": "Ø§ÙØªÙÙÙ Ø§ÙØ¹Ø±Ø§ÙÙ - Iraqi Tech",
+   "dur": "6:59"
+  },
+  {
+   "id": "BVIw2RbfDQQ",
+   "title": "Ø³ÙØ³ÙØ© Ø´Ø±Ø­ Ø¯ÙØ§Ù Ø§ÙØ§ÙØ³ÙÙ | ØªØ¹ÙÙ ÙÙÙÙØ© ØªØ­ÙÙÙ Ø­Ø§ÙØ© Ø§ÙØ£Ø­Ø±Ù Ø¨Ø§Ø³ØªØ®Ø¯Ø§Ù Ø§ÙØ¯",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "3:19"
+  },
+  {
+   "id": "vgeFEI92O3g",
+   "title": "Ø§ÙØ¯Ø§ÙÙ Ø§ÙØ®Ø±Ø§ÙÙÙ Subtotal ÙØ§ÙÙØ±Ù Ø¨ÙÙÙØ§ ÙØ¨ÙÙ Ø§ÙØ¯ÙØ§Ù Ø§ÙØ¨Ø³ÙØ·Ù | ØªØ¹ÙÙÙ Ø§ÙØ§Ù",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "6:07"
+  },
+  {
+   "id": "36kp-6iSPRA",
+   "title": "Ø³ÙØ³ÙØ© Ø´Ø±Ø­ Ø¯ÙØ§Ù Ø§ÙØ§ÙØ³ÙÙ | Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ Left ÙØ§ÙØ¯Ø§ÙÙ Right : ÙÙØ­ØµÙÙ Ø¹ÙÙ Ø¬Ø²Ø¡ Ù",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "3:58"
+  },
+  {
+   "id": "DT3ISR6M9CI",
+   "title": "Ø´Ø±Ø­ Ø§ÙÙ Ø§ÙØ¯ÙØ§Ù Ø§ÙÙØµÙØ© ÙÙ Ø§ÙØ§ÙØ³Ù - ÙÙØ±Ø³ Ø§ÙØ§ÙØ³Ù",
+   "channel": "Omar Elaskry",
+   "dur": "10:33"
+  }
+ ],
+ "khaledshaaban الدوال المالية": [
+  {
+   "id": "eF1wIq9IpU8",
+   "title": "Financial Functions Ø£Ø´ÙØ± Ø§ÙØ¯ÙØ§Ù Ø§ÙÙØ§ÙÙØ©   (Ø§ÙÙØ§ÙÙ)",
+   "channel": "Khaled Ezzat",
+   "dur": "23:31"
+  }
+ ],
+ "khaledshaaban الدوال الاحصائية": [
+  {
+   "id": "vgeFEI92O3g",
+   "title": "Ø§ÙØ¯Ø§ÙÙ Ø§ÙØ®Ø±Ø§ÙÙÙ Subtotal ÙØ§ÙÙØ±Ù Ø¨ÙÙÙØ§ ÙØ¨ÙÙ Ø§ÙØ¯ÙØ§Ù Ø§ÙØ¨Ø³ÙØ·Ù | ØªØ¹ÙÙÙ Ø§ÙØ§Ù",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "6:07"
+  },
+  {
+   "id": "BVIw2RbfDQQ",
+   "title": "Ø³ÙØ³ÙØ© Ø´Ø±Ø­ Ø¯ÙØ§Ù Ø§ÙØ§ÙØ³ÙÙ | ØªØ¹ÙÙ ÙÙÙÙØ© ØªØ­ÙÙÙ Ø­Ø§ÙØ© Ø§ÙØ£Ø­Ø±Ù Ø¨Ø§Ø³ØªØ®Ø¯Ø§Ù Ø§ÙØ¯",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "3:19"
+  },
+  {
+   "id": "CbT3xJQB4TM",
+   "title": "Ø³ÙØ³ÙØ© Ø´Ø±Ø­ Ø¯ÙØ§Ù Ø§ÙØ§ÙØ³ÙÙ | Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙØ© Average | ÙØ­Ø³Ø§Ø¨ Ø§ÙÙØªÙØ³Ø· Ø§Ù Ø§ÙÙØ¹Ø¯Ù Ù",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "2:57"
+  },
+  {
+   "id": "MvXZSVMc2zc",
+   "title": "13 - ÙÙØ±Ø³ Power BI ÙÙ Ø§ÙØ¨Ø¯Ø§ÙØ© ÙÙØ§Ø­ØªØ±Ø§Ù | Ø´Ø±Ø­ Ø¯ÙØ§Ù FILTER Ù ALL Ø£Ø³Ø§Ø³ ÙÙÙ Ø§ÙÙÙ DAX",
+   "channel": "",
+   "dur": ""
+  },
+  {
+   "id": "bY2OP9N6gIA",
+   "title": "Ø³ÙØ³ÙØ© Ø´Ø±Ø­ Ø¯ÙØ§Ù Ø§ÙØ§ÙØ³ÙÙ | Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙØ© Sum | ÙØ§Ø®ØªØµØ§Ø±ÙØ§ Ø§ÙØ±ÙÙØ¨",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "2:43"
+  },
+  {
+   "id": "0FwJiSs-HsE",
+   "title": "16 - ÙÙØ±Ø³ Power BI ÙÙ Ø§ÙØ¨Ø¯Ø§ÙØ© ÙÙØ§Ø­ØªØ±Ø§Ù | Ø´Ø±Ø­ Ø§ÙØ¯Ø§ÙÙ IF ÙÙ DAX ÙÙ Power BI",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "8:40"
+  }
+ ],
+ "khaledshaaban دوال التاريخ والوقت": [
+  {
+   "id": "3tJi3vm38Gw",
+   "title": "Date and time functions in Excel - Excel course",
+   "channel": "Omar Elaskry",
+   "dur": "11:14"
+  },
+  {
+   "id": "Go1Dsc91d5c",
+   "title": "Excel Functions Series | Explaining the NOW and TODAY Functions: How to Get the Current Date and ...",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "2:09"
+  },
+  {
+   "id": "cqpfkkdY0zg",
+   "title": "Ø§ÙÙ 16 Ø¯Ø§ÙØ© ÙÙ Ø¯ÙØ§Ù Ø§ÙØªØ§Ø±ÙØ® ÙØ§ÙÙÙØª ÙÙ Excel | ÙÙØ±Ø³ Excel ÙÙ Ø§ÙØµÙØ± #Ø§ÙØ³Ù#Ø§ØªØ",
+   "channel": "Mohamed Trikaaa - ÙØ­ÙØ¯ ØªØ±ÙÙØ§",
+   "dur": "14:08"
+  },
+  {
+   "id": "7j6LCJHq-l0",
+   "title": "Ø¥Ø¯Ø±Ø§Ø¬ Ø§ÙØªØ§Ø±ÙØ® ÙØ§ÙÙÙØª ÙÙ Ø§ÙØ§ÙØ³ÙÙ ØªÙÙØ§Ø¦ÙØ§Ù ÙÙ Ø®ÙØ§Ù Ø§Ø®ØªØµØ§Ø± Ø§Ù ÙØ¹Ø§Ø¯ÙÙ",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "3:44"
+  },
+  {
+   "id": "SF-wLgfwrl8",
+   "title": "ÙØªØ§Ø¨Ø© Ø§ÙØªØ§Ø±ÙØ® ÙØ§ÙÙÙØª Ø§ÙØ­Ø§ÙÙ ÙØªØºÙÙØ±Ù Ø¨Ø´ÙÙ ØªÙÙØ§Ø¦Ù",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "4:41"
+  },
+  {
+   "id": "2_orgTqfHzA",
+   "title": "Ø¥Ø¯Ø±Ø§Ø¬ Ø§ÙØªØ§Ø±ÙØ® ÙØ§ÙÙÙØª ÙØ±ÙÙ Ø§ÙØµÙØ­Ù ØªÙÙØ§Ø¦ÙØ§Ù Ø¹ÙØ¯ Ø§ÙØ·Ø¨Ø§Ø¹Ø© ÙÙ Ø¨Ø±ÙØ§ÙØ¬ Ø§",
+   "channel": "Khaled Shaaban | Learn Excel & Power BI",
+   "dur": "2:02"
+  }
+ ]
+}

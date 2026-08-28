@@ -1,0 +1,3173 @@
+{
+ "our-10-featured-functions": {
+  "title": "Our 10 featured functions",
+  "items": [
+   {
+    "name": "SUM",
+    "slug": "sum",
+    "since": null,
+    "en": "Use this function to add the values in cells."
+   },
+   {
+    "name": "IF",
+    "slug": "if",
+    "since": null,
+    "en": "Use this function to return one value if a condition is true and another value if it's false. <a href=\"/en-us/topic/3f12e6c7-887b-487e-a8f3-31742d060729\" data-linktype=\"absolute-path\">Here's a video about using the IF function</a>."
+   },
+   {
+    "name": "SUMIFS",
+    "slug": "sumifs",
+    "since": null,
+    "en": "Use this function when you need to add the cells in a range that meet multiple criteria."
+   },
+   {
+    "name": "XLOOKUP",
+    "slug": "xlookup",
+    "since": null,
+    "en": "Use this function when you need to search a range or an array, and return an item corresponding to the first match it finds. If a match doesn't exist, then XLOOKUP can return the closest (approximate) match."
+   },
+   {
+    "name": "COUNTIFS",
+    "slug": "countifs",
+    "since": null,
+    "en": "Use this function to count the number of cells within a range that meet multiple criteria."
+   },
+   {
+    "name": "COUNT",
+    "slug": "count",
+    "since": null,
+    "en": "Use this function to count how many numbers are in the list of arguments. You can use <a href=\"functions/counta-function\" data-linktype=\"relative-path\">COUNTA</a> to count how many values are in the list of arguments."
+   },
+   {
+    "name": "LET",
+    "slug": "let",
+    "since": null,
+    "en": "Use this function to assign names to calculation results."
+   },
+   {
+    "name": "FILTER",
+    "slug": "filter",
+    "since": null,
+    "en": "Use this function to filter a range of data based on criteria you define."
+   },
+   {
+    "name": "UNIQUE",
+    "slug": "unique",
+    "since": null,
+    "en": "Use this function to return a list of unique values in a list or range."
+   },
+   {
+    "name": "TEXTBEFORE",
+    "slug": "textbefore",
+    "since": null,
+    "en": "Use this function to return text that occurs before a given character or string. You can use <a href=\"functions/textafter-function\" data-linktype=\"relative-path\">TEXTAFTER</a>to return text that occurs after a given character or string."
+   }
+  ]
+ },
+ "compatibility": {
+  "title": "Compatibility",
+  "items": [
+   {
+    "name": "BETADIST",
+    "slug": "betadist",
+    "since": null,
+    "en": "Returns the beta cumulative distribution function"
+   },
+   {
+    "name": "BETAINV",
+    "slug": "betainv",
+    "since": null,
+    "en": "Returns the inverse of the cumulative distribution function for a specified beta distribution"
+   },
+   {
+    "name": "BINOMDIST",
+    "slug": "binomdist",
+    "since": null,
+    "en": "Returns the individual term binomial distribution probability"
+   },
+   {
+    "name": "CHIDIST",
+    "slug": "chidist",
+    "since": null,
+    "en": "Returns the one-tailed probability of the chi-squared distribution"
+   },
+   {
+    "name": "CHIINV",
+    "slug": "chiinv",
+    "since": null,
+    "en": "Returns the inverse of the one-tailed probability of the chi-squared distribution"
+   },
+   {
+    "name": "CHITEST",
+    "slug": "chitest",
+    "since": null,
+    "en": "Returns the test for independence"
+   },
+   {
+    "name": "CONCATENATE",
+    "slug": "concatenate",
+    "since": null,
+    "en": "Joins two or more text strings into one string"
+   },
+   {
+    "name": "CONFIDENCE",
+    "slug": "confidence",
+    "since": null,
+    "en": "Returns the confidence interval for a population mean"
+   },
+   {
+    "name": "COVAR",
+    "slug": "covar",
+    "since": null,
+    "en": "Returns covariance, the average of the products of paired deviations"
+   },
+   {
+    "name": "CRITBINOM",
+    "slug": "critbinom",
+    "since": null,
+    "en": "Returns the smallest value for which the cumulative binomial distribution is less than or equal to a criterion value"
+   },
+   {
+    "name": "EXPONDIST",
+    "slug": "expondist",
+    "since": null,
+    "en": "Returns the exponential distribution"
+   },
+   {
+    "name": "FDIST",
+    "slug": "fdist",
+    "since": null,
+    "en": "Returns the F probability distribution"
+   },
+   {
+    "name": "FINV",
+    "slug": "finv",
+    "since": null,
+    "en": "Returns the inverse of the F probability distribution"
+   },
+   {
+    "name": "FLOOR",
+    "slug": "floor",
+    "since": null,
+    "en": "Rounds a number down, toward zero"
+   },
+   {
+    "name": "FORECAST",
+    "slug": "forecast-and-forecast-linear-functions",
+    "since": null,
+    "en": "Calculates, or predicts, a future value by using existing values."
+   },
+   {
+    "name": "FTEST",
+    "slug": "ftest",
+    "since": null,
+    "en": "Returns the result of an F-test"
+   },
+   {
+    "name": "GAMMADIST",
+    "slug": "gammadist",
+    "since": null,
+    "en": "Returns the gamma distribution"
+   },
+   {
+    "name": "GAMMAINV",
+    "slug": "gammainv",
+    "since": null,
+    "en": "Returns the inverse of the gamma cumulative distribution"
+   },
+   {
+    "name": "HYPGEOMDIST",
+    "slug": "hypgeomdist",
+    "since": null,
+    "en": "Returns the hypergeometric distribution"
+   },
+   {
+    "name": "LOGINV",
+    "slug": "loginv",
+    "since": null,
+    "en": "Returns the inverse of the lognormal cumulative distribution function"
+   },
+   {
+    "name": "LOGNORMDIST",
+    "slug": "lognormdist",
+    "since": null,
+    "en": "Returns the cumulative lognormal distribution"
+   },
+   {
+    "name": "MODE",
+    "slug": "mode",
+    "since": null,
+    "en": "Returns the most common value in a data set"
+   },
+   {
+    "name": "NEGBINOMDIST",
+    "slug": "negbinomdist",
+    "since": null,
+    "en": "Returns the negative binomial distribution"
+   },
+   {
+    "name": "NORMDIST",
+    "slug": "normdist",
+    "since": null,
+    "en": "Returns the normal cumulative distribution"
+   },
+   {
+    "name": "NORMINV",
+    "slug": "norminv",
+    "since": null,
+    "en": "Returns the inverse of the normal cumulative distribution"
+   },
+   {
+    "name": "NORMSDIST",
+    "slug": "normsdist",
+    "since": null,
+    "en": "Returns the standard normal cumulative distribution"
+   },
+   {
+    "name": "NORMSINV",
+    "slug": "normsinv",
+    "since": null,
+    "en": "Returns the inverse of the standard normal cumulative distribution"
+   },
+   {
+    "name": "PERCENTILE",
+    "slug": "percentile",
+    "since": null,
+    "en": "Returns the k-th percentile of values in a range"
+   },
+   {
+    "name": "PERCENTRANK",
+    "slug": "percentrank",
+    "since": null,
+    "en": "Returns the percentage rank of a value in a data set"
+   },
+   {
+    "name": "POISSON",
+    "slug": "poisson",
+    "since": null,
+    "en": "Returns the Poisson distribution"
+   },
+   {
+    "name": "QUARTILE",
+    "slug": "quartile",
+    "since": null,
+    "en": "Returns the quartile of a data set"
+   },
+   {
+    "name": "RANK",
+    "slug": "rank",
+    "since": null,
+    "en": "Returns the rank of a number in a list of numbers"
+   },
+   {
+    "name": "STDEV",
+    "slug": "stdev",
+    "since": null,
+    "en": "Estimates standard deviation based on a sample"
+   },
+   {
+    "name": "STDEVP",
+    "slug": "stdevp",
+    "since": null,
+    "en": "Calculates standard deviation based on the entire population"
+   },
+   {
+    "name": "TDIST",
+    "slug": "tdist",
+    "since": null,
+    "en": "Returns the Student's t-distribution"
+   },
+   {
+    "name": "TINV",
+    "slug": "tinv",
+    "since": null,
+    "en": "Returns the inverse of the Student's t-distribution"
+   },
+   {
+    "name": "TTEST",
+    "slug": "ttest",
+    "since": null,
+    "en": "Returns the probability associated with a Student's t-test"
+   },
+   {
+    "name": "VAR",
+    "slug": "var",
+    "since": null,
+    "en": "Estimates variance based on a sample"
+   },
+   {
+    "name": "VARP",
+    "slug": "varp",
+    "since": null,
+    "en": "Calculates variance based on the entire population"
+   },
+   {
+    "name": "WEIBULL",
+    "slug": "weibull",
+    "since": null,
+    "en": "Returns the Weibull distribution"
+   },
+   {
+    "name": "ZTEST",
+    "slug": "ztest",
+    "since": null,
+    "en": "Returns the one-tailed probability-value of a z-test"
+   }
+  ]
+ },
+ "cubes": {
+  "title": "Cubes",
+  "items": [
+   {
+    "name": "CUBEKPIMEMBER",
+    "slug": "cubekpimember",
+    "since": null,
+    "en": "Returns a key performance indicator (KPI) property and displays the KPI name in the cell. A KPI is a quantifiable measurement, such as monthly gross profit or quarterly employee turnover, that is used to monitor an organization's performanc"
+   },
+   {
+    "name": "CUBEMEMBER",
+    "slug": "cubemember",
+    "since": null,
+    "en": "Returns a member or tuple from the cube. Use to validate that the member or tuple exists in the cube."
+   },
+   {
+    "name": "CUBEMEMBERPROPERTY",
+    "slug": "cubememberproperty",
+    "since": null,
+    "en": "Returns the value of a member property from the cube. Use to validate that a member name exists within the cube and to return the specified property for this member."
+   },
+   {
+    "name": "CUBERANKEDMEMBER",
+    "slug": "cuberankedmember",
+    "since": null,
+    "en": "Returns the nth, or ranked, member in a set. Use to return one or more elements in a set, such as the top sales performer or the top 10 students."
+   },
+   {
+    "name": "CUBESET",
+    "slug": "cubeset",
+    "since": null,
+    "en": "Defines a calculated set of members or tuples by sending a set expression to the cube on the server, which creates the set, and then returns that set to Microsoft Excel."
+   },
+   {
+    "name": "CUBESETCOUNT",
+    "slug": "cubesetcount",
+    "since": null,
+    "en": "Returns the number of items in a set."
+   },
+   {
+    "name": "CUBEVALUE",
+    "slug": "cubevalue",
+    "since": null,
+    "en": "Returns an aggregated value from the cube."
+   }
+  ]
+ },
+ "database-functions": {
+  "title": "Database functions",
+  "items": [
+   {
+    "name": "DAVERAGE",
+    "slug": "daverage",
+    "since": null,
+    "en": "Returns the average of selected database entries"
+   },
+   {
+    "name": "DCOUNT",
+    "slug": "dcount",
+    "since": null,
+    "en": "Counts the cells that contain numbers in a database"
+   },
+   {
+    "name": "DCOUNTA",
+    "slug": "dcounta",
+    "since": null,
+    "en": "Counts nonblank cells in a database"
+   },
+   {
+    "name": "DGET",
+    "slug": "dget",
+    "since": null,
+    "en": "Extracts from a database a single record that matches the specified criteria"
+   },
+   {
+    "name": "DMAX",
+    "slug": "dmax",
+    "since": null,
+    "en": "Returns the maximum value from selected database entries"
+   },
+   {
+    "name": "DMIN",
+    "slug": "dmin",
+    "since": null,
+    "en": "Returns the minimum value from selected database entries"
+   },
+   {
+    "name": "DPRODUCT",
+    "slug": "dproduct",
+    "since": null,
+    "en": "Multiplies the values in a particular field of records that match the criteria in a database"
+   },
+   {
+    "name": "DSTDEV",
+    "slug": "dstdev",
+    "since": null,
+    "en": "Estimates the standard deviation based on a sample of selected database entries"
+   },
+   {
+    "name": "DSTDEVP",
+    "slug": "dstdevp",
+    "since": null,
+    "en": "Calculates the standard deviation based on the entire population of selected database entries"
+   },
+   {
+    "name": "DSUM",
+    "slug": "dsum",
+    "since": null,
+    "en": "Adds the numbers in the field column of records in the database that match the criteria"
+   },
+   {
+    "name": "DVAR",
+    "slug": "dvar",
+    "since": null,
+    "en": "Estimates variance based on a sample from selected database entries"
+   },
+   {
+    "name": "DVARP",
+    "slug": "dvarp",
+    "since": null,
+    "en": "Calculates variance based on the entire population of selected database entries"
+   }
+  ]
+ },
+ "date-and-time-functions": {
+  "title": "Date and time functions",
+  "items": [
+   {
+    "name": "DATE",
+    "slug": "date",
+    "since": null,
+    "en": "Returns the serial number of a particular date"
+   },
+   {
+    "name": "DATEDIF",
+    "slug": "datedif",
+    "since": null,
+    "en": "Calculates the number of days, months, or years between two dates. This function is useful in formulas where you need to calculate an age."
+   },
+   {
+    "name": "DATEVALUE",
+    "slug": "datevalue",
+    "since": null,
+    "en": "Converts a date in the form of text to a serial number"
+   },
+   {
+    "name": "DAY",
+    "slug": "day",
+    "since": null,
+    "en": "Converts a serial number to a day of the month"
+   },
+   {
+    "name": "DAYS",
+    "slug": "days",
+    "since": "2013",
+    "en": "Returns the number of days between two dates"
+   },
+   {
+    "name": "DAYS360",
+    "slug": "days360",
+    "since": null,
+    "en": "Calculates the number of days between two dates based on a 360-day year"
+   },
+   {
+    "name": "EDATE",
+    "slug": "edate",
+    "since": null,
+    "en": "Returns the serial number of the date that is the indicated number of months before or after the start date"
+   },
+   {
+    "name": "EOMONTH",
+    "slug": "eomonth",
+    "since": null,
+    "en": "Returns the serial number of the last day of the month before or after a specified number of months"
+   },
+   {
+    "name": "HOUR",
+    "slug": "hour",
+    "since": null,
+    "en": "Converts a serial number to an hour"
+   },
+   {
+    "name": "ISOWEEKNUM",
+    "slug": "isoweeknum",
+    "since": "2013",
+    "en": "Returns the number of the ISO week number of the year for a given date"
+   },
+   {
+    "name": "MINUTE",
+    "slug": "minute",
+    "since": null,
+    "en": "Converts a serial number to a minute"
+   },
+   {
+    "name": "MONTH",
+    "slug": "month",
+    "since": null,
+    "en": "Converts a serial number to a month"
+   },
+   {
+    "name": "NETWORKDAYS",
+    "slug": "networkdays",
+    "since": null,
+    "en": "Returns the number of whole workdays between two dates"
+   },
+   {
+    "name": "NETWORKDAYS.INTL",
+    "slug": "networkdays-intl",
+    "since": "2010",
+    "en": "Returns the number of whole workdays between two dates using parameters to indicate which and how many days are weekend days"
+   },
+   {
+    "name": "NOW",
+    "slug": "now",
+    "since": null,
+    "en": "Returns the serial number of the current date and time"
+   },
+   {
+    "name": "SECOND",
+    "slug": "second",
+    "since": null,
+    "en": "Converts a serial number to a second"
+   },
+   {
+    "name": "TIME",
+    "slug": "time",
+    "since": null,
+    "en": "Returns the serial number of a particular time"
+   },
+   {
+    "name": "TIMEVALUE",
+    "slug": "timevalue",
+    "since": null,
+    "en": "Converts a time in the form of text to a serial number"
+   },
+   {
+    "name": "TODAY",
+    "slug": "today",
+    "since": null,
+    "en": "Returns the serial number of today's date"
+   },
+   {
+    "name": "WEEKDAY",
+    "slug": "weekday",
+    "since": null,
+    "en": "Converts a serial number to a day of the week"
+   },
+   {
+    "name": "WEEKNUM",
+    "slug": "weeknum",
+    "since": null,
+    "en": "Converts a serial number to a number representing where the week falls numerically with a year"
+   },
+   {
+    "name": "WORKDAY",
+    "slug": "workday",
+    "since": null,
+    "en": "Returns the serial number of the date before or after a specified number of workdays"
+   },
+   {
+    "name": "WORKDAY.INTL",
+    "slug": "workday-intl",
+    "since": "2010",
+    "en": "Returns the serial number of the date before or after a specified number of workdays using parameters to indicate which and how many days are weekend days"
+   },
+   {
+    "name": "YEAR",
+    "slug": "year",
+    "since": null,
+    "en": "Converts a serial number to a year"
+   },
+   {
+    "name": "YEARFRAC",
+    "slug": "yearfrac",
+    "since": null,
+    "en": "Returns the year fraction representing the number of whole days between start_date and end_date"
+   }
+  ]
+ },
+ "engineering-functions": {
+  "title": "Engineering functions",
+  "items": [
+   {
+    "name": "BESSELI",
+    "slug": "besseli",
+    "since": null,
+    "en": "Returns the modified Bessel function In(x)"
+   },
+   {
+    "name": "BESSELJ",
+    "slug": "besselj",
+    "since": null,
+    "en": "Returns the Bessel function Jn(x)"
+   },
+   {
+    "name": "BESSELK",
+    "slug": "besselk",
+    "since": null,
+    "en": "Returns the modified Bessel function Kn(x)"
+   },
+   {
+    "name": "BESSELY",
+    "slug": "bessely",
+    "since": null,
+    "en": "Returns the Bessel function Yn(x)"
+   },
+   {
+    "name": "BIN2DEC",
+    "slug": "bin2dec",
+    "since": null,
+    "en": "Converts a binary number to decimal"
+   },
+   {
+    "name": "BIN2HEX",
+    "slug": "bin2hex",
+    "since": null,
+    "en": "Converts a binary number to hexadecimal"
+   },
+   {
+    "name": "BIN2OCT",
+    "slug": "bin2oct",
+    "since": null,
+    "en": "Converts a binary number to octal"
+   },
+   {
+    "name": "BITAND",
+    "slug": "bitand",
+    "since": "2013",
+    "en": "Returns a 'Bitwise And' of two numbers"
+   },
+   {
+    "name": "BITLSHIFT",
+    "slug": "bitlshift",
+    "since": "2013",
+    "en": "Returns a value number shifted left by shift_amount bits"
+   },
+   {
+    "name": "BITOR",
+    "slug": "bitor",
+    "since": "2013",
+    "en": "Returns a bitwise OR of 2 numbers"
+   },
+   {
+    "name": "BITRSHIFT",
+    "slug": "bitrshift",
+    "since": "2013",
+    "en": "Returns a value number shifted right by shift_amount bits"
+   },
+   {
+    "name": "BITXOR",
+    "slug": "bitxor",
+    "since": "2013",
+    "en": "Returns a bitwise 'Exclusive Or' of two numbers"
+   },
+   {
+    "name": "COMPLEX",
+    "slug": "complex",
+    "since": null,
+    "en": "Converts real and imaginary coefficients into a complex number"
+   },
+   {
+    "name": "CONVERT",
+    "slug": "convert",
+    "since": null,
+    "en": "Converts a number from one measurement system to another"
+   },
+   {
+    "name": "DEC2BIN",
+    "slug": "dec2bin",
+    "since": null,
+    "en": "Converts a decimal number to binary"
+   },
+   {
+    "name": "DEC2HEX",
+    "slug": "dec2hex",
+    "since": null,
+    "en": "Converts a decimal number to hexadecimal"
+   },
+   {
+    "name": "DEC2OCT",
+    "slug": "dec2oct",
+    "since": null,
+    "en": "Converts a decimal number to octal"
+   },
+   {
+    "name": "DELTA",
+    "slug": "delta",
+    "since": null,
+    "en": "Tests whether two values are equal"
+   },
+   {
+    "name": "ERF",
+    "slug": "erf",
+    "since": null,
+    "en": "Returns the error function"
+   },
+   {
+    "name": "ERF.PRECISE",
+    "slug": "erf-precise",
+    "since": "2010",
+    "en": "Returns the error function"
+   },
+   {
+    "name": "ERFC",
+    "slug": "erfc",
+    "since": null,
+    "en": "Returns the complementary error function"
+   },
+   {
+    "name": "ERFC.PRECISE",
+    "slug": "erfc-precise",
+    "since": "2010",
+    "en": "Returns the complementary ERF function integrated between x and infinity"
+   },
+   {
+    "name": "GESTEP",
+    "slug": "gestep",
+    "since": null,
+    "en": "Tests whether a number is greater than a threshold value"
+   },
+   {
+    "name": "HEX2BIN",
+    "slug": "hex2bin",
+    "since": null,
+    "en": "Converts a hexadecimal number to binary"
+   },
+   {
+    "name": "HEX2DEC",
+    "slug": "hex2dec",
+    "since": null,
+    "en": "Converts a hexadecimal number to decimal"
+   },
+   {
+    "name": "HEX2OCT",
+    "slug": "hex2oct",
+    "since": null,
+    "en": "Converts a hexadecimal number to octal"
+   },
+   {
+    "name": "IMABS",
+    "slug": "imabs",
+    "since": null,
+    "en": "Returns the absolute value (modulus) of a complex number"
+   },
+   {
+    "name": "IMAGINARY",
+    "slug": "imaginary",
+    "since": null,
+    "en": "Returns the imaginary coefficient of a complex number"
+   },
+   {
+    "name": "IMARGUMENT",
+    "slug": "imargument",
+    "since": null,
+    "en": "Returns the argument theta, an angle expressed in radians"
+   },
+   {
+    "name": "IMCONJUGATE",
+    "slug": "imconjugate",
+    "since": null,
+    "en": "Returns the complex conjugate of a complex number"
+   },
+   {
+    "name": "IMCOS",
+    "slug": "imcos",
+    "since": null,
+    "en": "Returns the cosine of a complex number"
+   },
+   {
+    "name": "IMCOSH",
+    "slug": "imcosh",
+    "since": "2013",
+    "en": "Returns the hyperbolic cosine of a complex number"
+   },
+   {
+    "name": "IMCOT",
+    "slug": "imcot",
+    "since": "2013",
+    "en": "Returns the cotangent of a complex number"
+   },
+   {
+    "name": "IMCSC",
+    "slug": "imcsc",
+    "since": "2013",
+    "en": "Returns the cosecant of a complex number"
+   },
+   {
+    "name": "IMCSCH",
+    "slug": "imcsch",
+    "since": "2013",
+    "en": "Returns the hyperbolic cosecant of a complex number"
+   },
+   {
+    "name": "IMDIV",
+    "slug": "imdiv",
+    "since": null,
+    "en": "Returns the quotient of two complex numbers"
+   },
+   {
+    "name": "IMEXP",
+    "slug": "imexp",
+    "since": null,
+    "en": "Returns the exponential of a complex number"
+   },
+   {
+    "name": "IMLN",
+    "slug": "imln",
+    "since": null,
+    "en": "Returns the natural logarithm of a complex number"
+   },
+   {
+    "name": "IMLOG10",
+    "slug": "imlog10",
+    "since": null,
+    "en": "Returns the base-10 logarithm of a complex number"
+   },
+   {
+    "name": "IMLOG2",
+    "slug": "imlog2",
+    "since": null,
+    "en": "Returns the base-2 logarithm of a complex number"
+   },
+   {
+    "name": "IMPOWER",
+    "slug": "impower",
+    "since": null,
+    "en": "Returns a complex number raised to an integer power"
+   },
+   {
+    "name": "IMPRODUCT",
+    "slug": "improduct",
+    "since": null,
+    "en": "Returns the product of from 2 to 255 complex numbers"
+   },
+   {
+    "name": "IMREAL",
+    "slug": "imreal",
+    "since": null,
+    "en": "Returns the real coefficient of a complex number"
+   },
+   {
+    "name": "IMSEC",
+    "slug": "imsec",
+    "since": "2013",
+    "en": "Returns the secant of a complex number"
+   },
+   {
+    "name": "IMSECH",
+    "slug": "imsech",
+    "since": "2013",
+    "en": "Returns the hyperbolic secant of a complex number"
+   },
+   {
+    "name": "IMSIN",
+    "slug": "imsin",
+    "since": null,
+    "en": "Returns the sine of a complex number"
+   },
+   {
+    "name": "IMSINH",
+    "slug": "imsinh",
+    "since": "2013",
+    "en": "Returns the hyperbolic sine of a complex number"
+   },
+   {
+    "name": "IMSQRT",
+    "slug": "imsqrt",
+    "since": null,
+    "en": "Returns the square root of a complex number"
+   },
+   {
+    "name": "IMSUB",
+    "slug": "imsub",
+    "since": null,
+    "en": "Returns the difference between two complex numbers"
+   },
+   {
+    "name": "IMSUM",
+    "slug": "imsum",
+    "since": null,
+    "en": "Returns the sum of complex numbers"
+   },
+   {
+    "name": "IMTAN",
+    "slug": "imtan",
+    "since": "2013",
+    "en": "Returns the tangent of a complex number"
+   },
+   {
+    "name": "OCT2BIN",
+    "slug": "oct2bin",
+    "since": null,
+    "en": "Converts an octal number to binary"
+   },
+   {
+    "name": "OCT2DEC",
+    "slug": "oct2dec",
+    "since": null,
+    "en": "Converts an octal number to decimal"
+   },
+   {
+    "name": "OCT2HEX",
+    "slug": "oct2hex",
+    "since": null,
+    "en": "Converts an octal number to hexadecimal"
+   }
+  ]
+ },
+ "financial-functions": {
+  "title": "Financial functions",
+  "items": [
+   {
+    "name": "ACCRINT",
+    "slug": "accrint",
+    "since": null,
+    "en": "Returns the accrued interest for a security that pays periodic interest"
+   },
+   {
+    "name": "ACCRINTM",
+    "slug": "accrintm",
+    "since": null,
+    "en": "Returns the accrued interest for a security that pays interest at maturity"
+   },
+   {
+    "name": "AMORDEGRC",
+    "slug": "amordegrc",
+    "since": null,
+    "en": "Returns the depreciation for each accounting period by using a depreciation coefficient"
+   },
+   {
+    "name": "AMORLINC",
+    "slug": "amorlinc",
+    "since": null,
+    "en": "Returns the depreciation for each accounting period"
+   },
+   {
+    "name": "COUPDAYBS",
+    "slug": "coupdaybs",
+    "since": null,
+    "en": "Returns the number of days from the beginning of the coupon period to the settlement date"
+   },
+   {
+    "name": "COUPDAYS",
+    "slug": "coupdays",
+    "since": null,
+    "en": "Returns the number of days in the coupon period that contains the settlement date"
+   },
+   {
+    "name": "COUPDAYSNC",
+    "slug": "coupdaysnc",
+    "since": null,
+    "en": "Returns the number of days from the settlement date to the next coupon date"
+   },
+   {
+    "name": "COUPNCD",
+    "slug": "coupncd",
+    "since": null,
+    "en": "Returns the next coupon date after the settlement date"
+   },
+   {
+    "name": "COUPNUM",
+    "slug": "coupnum",
+    "since": null,
+    "en": "Returns the number of coupons payable between the settlement date and maturity date"
+   },
+   {
+    "name": "COUPPCD",
+    "slug": "couppcd",
+    "since": null,
+    "en": "Returns the previous coupon date before the settlement date"
+   },
+   {
+    "name": "CUMIPMT",
+    "slug": "cumipmt",
+    "since": null,
+    "en": "Returns the cumulative interest paid between two periods"
+   },
+   {
+    "name": "CUMPRINC",
+    "slug": "cumprinc",
+    "since": null,
+    "en": "Returns the cumulative principal paid on a loan between two periods"
+   },
+   {
+    "name": "DB",
+    "slug": "db",
+    "since": null,
+    "en": "Returns the depreciation of an asset for a specified period by using the fixed-declining balance method"
+   },
+   {
+    "name": "DDB",
+    "slug": "ddb",
+    "since": null,
+    "en": "Returns the depreciation of an asset for a specified period by using the double-declining balance method or some other method that you specify"
+   },
+   {
+    "name": "DISC",
+    "slug": "disc",
+    "since": null,
+    "en": "Returns the discount rate for a security"
+   },
+   {
+    "name": "DOLLARDE",
+    "slug": "dollarde",
+    "since": null,
+    "en": "Converts a dollar price, expressed as a fraction, into a dollar price, expressed as a decimal number"
+   },
+   {
+    "name": "DOLLARFR",
+    "slug": "dollarfr",
+    "since": null,
+    "en": "Converts a dollar price, expressed as a decimal number, into a dollar price, expressed as a fraction"
+   },
+   {
+    "name": "DURATION",
+    "slug": "duration",
+    "since": null,
+    "en": "Returns the annual duration of a security with periodic interest payments"
+   },
+   {
+    "name": "EFFECT",
+    "slug": "effect",
+    "since": null,
+    "en": "Returns the effective annual interest rate"
+   },
+   {
+    "name": "FV",
+    "slug": "fv",
+    "since": null,
+    "en": "Returns the future value of an investment"
+   },
+   {
+    "name": "FVSCHEDULE",
+    "slug": "fvschedule",
+    "since": null,
+    "en": "Returns the future value of an initial principal after applying a series of compound interest rates"
+   },
+   {
+    "name": "INTRATE",
+    "slug": "intrate",
+    "since": null,
+    "en": "Returns the interest rate for a fully invested security"
+   },
+   {
+    "name": "IPMT",
+    "slug": "ipmt",
+    "since": null,
+    "en": "Returns the interest payment for an investment for a given period"
+   },
+   {
+    "name": "IRR",
+    "slug": "irr",
+    "since": null,
+    "en": "Returns the internal rate of return for a series of cash flows"
+   },
+   {
+    "name": "ISPMT",
+    "slug": "ispmt",
+    "since": null,
+    "en": "Calculates the interest paid during a specific period of an investment"
+   },
+   {
+    "name": "MDURATION",
+    "slug": "mduration",
+    "since": null,
+    "en": "Returns the Macauley modified duration for a security with an assumed par value of $100"
+   },
+   {
+    "name": "MIRR",
+    "slug": "mirr",
+    "since": null,
+    "en": "Returns the internal rate of return where positive and negative cash flows are financed at different rates"
+   },
+   {
+    "name": "NOMINAL",
+    "slug": "nominal",
+    "since": null,
+    "en": "Returns the annual nominal interest rate"
+   },
+   {
+    "name": "NPER",
+    "slug": "nper",
+    "since": null,
+    "en": "Returns the number of periods for an investment"
+   },
+   {
+    "name": "NPV",
+    "slug": "npv",
+    "since": null,
+    "en": "Returns the net present value of an investment based on a series of periodic cash flows and a discount rate"
+   },
+   {
+    "name": "ODDFPRICE",
+    "slug": "oddfprice",
+    "since": null,
+    "en": "Returns the price per $100 face value of a security with an odd first period"
+   },
+   {
+    "name": "ODDFYIELD",
+    "slug": "oddfyield",
+    "since": null,
+    "en": "Returns the yield of a security with an odd first period"
+   },
+   {
+    "name": "ODDLPRICE",
+    "slug": "oddlprice",
+    "since": null,
+    "en": "Returns the price per $100 face value of a security with an odd last period"
+   },
+   {
+    "name": "ODDLYIELD",
+    "slug": "oddlyield",
+    "since": null,
+    "en": "Returns the yield of a security with an odd last period"
+   },
+   {
+    "name": "PDURATION",
+    "slug": "pduration",
+    "since": "2013",
+    "en": "Returns the number of periods required by an investment to reach a specified value"
+   },
+   {
+    "name": "PMT",
+    "slug": "pmt",
+    "since": null,
+    "en": "Returns the periodic payment for an annuity"
+   },
+   {
+    "name": "PPMT",
+    "slug": "ppmt",
+    "since": null,
+    "en": "Returns the payment on the principal for an investment for a given period"
+   },
+   {
+    "name": "PRICE",
+    "slug": "price",
+    "since": null,
+    "en": "Returns the price per $100 face value of a security that pays periodic interest"
+   },
+   {
+    "name": "PRICEDISC",
+    "slug": "pricedisc",
+    "since": null,
+    "en": "Returns the price per $100 face value of a discounted security"
+   },
+   {
+    "name": "PRICEMAT",
+    "slug": "pricemat",
+    "since": null,
+    "en": "Returns the price per $100 face value of a security that pays interest at maturity"
+   },
+   {
+    "name": "PV",
+    "slug": "pv",
+    "since": null,
+    "en": "Returns the present value of an investment"
+   },
+   {
+    "name": "RATE",
+    "slug": "rate",
+    "since": null,
+    "en": "Returns the interest rate per period of an annuity"
+   },
+   {
+    "name": "RECEIVED",
+    "slug": "received",
+    "since": null,
+    "en": "Returns the amount received at maturity for a fully invested security"
+   },
+   {
+    "name": "RRI",
+    "slug": "rri",
+    "since": "2013",
+    "en": "Returns an equivalent interest rate for the growth of an investment"
+   },
+   {
+    "name": "SLN",
+    "slug": "sln",
+    "since": null,
+    "en": "Returns the straight-line depreciation of an asset for one period"
+   },
+   {
+    "name": "SYD",
+    "slug": "syd",
+    "since": null,
+    "en": "Returns the sum-of-years' digits depreciation of an asset for a specified period"
+   },
+   {
+    "name": "TBILLEQ",
+    "slug": "tbilleq",
+    "since": null,
+    "en": "Returns the bond-equivalent yield for a Treasury bill"
+   },
+   {
+    "name": "TBILLPRICE",
+    "slug": "tbillprice",
+    "since": null,
+    "en": "Returns the price per $100 face value for a Treasury bill"
+   },
+   {
+    "name": "TBILLYIELD",
+    "slug": "tbillyield",
+    "since": null,
+    "en": "Returns the yield for a Treasury bill"
+   },
+   {
+    "name": "VDB",
+    "slug": "vdb",
+    "since": null,
+    "en": "Returns the depreciation of an asset for a specified or partial period by using a declining balance method"
+   },
+   {
+    "name": "XIRR",
+    "slug": "xirr",
+    "since": null,
+    "en": "Returns the internal rate of return for a schedule of cash flows that is not necessarily periodic"
+   },
+   {
+    "name": "XNPV",
+    "slug": "xnpv",
+    "since": null,
+    "en": "Returns the net present value for a schedule of cash flows that is not necessarily periodic"
+   },
+   {
+    "name": "YIELD",
+    "slug": "yield",
+    "since": null,
+    "en": "Returns the yield on a security that pays periodic interest"
+   },
+   {
+    "name": "YIELDDISC",
+    "slug": "yielddisc",
+    "since": null,
+    "en": "Returns the annual yield for a discounted security; for example, a Treasury bill"
+   },
+   {
+    "name": "YIELDMAT",
+    "slug": "yieldmat",
+    "since": null,
+    "en": "Returns the annual yield of a security that pays interest at maturity"
+   }
+  ]
+ },
+ "information-functions": {
+  "title": "Information functions",
+  "items": [
+   {
+    "name": "CELL",
+    "slug": "cell",
+    "since": null,
+    "en": "Returns information about the formatting, location, or contents of a cell"
+   },
+   {
+    "name": "ERROR.TYPE",
+    "slug": "error-type",
+    "since": null,
+    "en": "Returns a number corresponding to an error type"
+   },
+   {
+    "name": "INFO",
+    "slug": "info",
+    "since": null,
+    "en": "Returns information about the current operating environment Note: This function is not available in Excel for the web."
+   },
+   {
+    "name": "ISBLANK",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is blank"
+   },
+   {
+    "name": "ISERR",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is any error value except #N/A"
+   },
+   {
+    "name": "ISERROR",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is any error value"
+   },
+   {
+    "name": "ISEVEN",
+    "slug": "iseven",
+    "since": null,
+    "en": "Returns TRUE if the number is even"
+   },
+   {
+    "name": "ISFORMULA",
+    "slug": "isformula",
+    "since": "2013",
+    "en": "Returns TRUE if there is a reference to a cell that contains a formula"
+   },
+   {
+    "name": "ISLOGICAL",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is a logical value"
+   },
+   {
+    "name": "ISNA",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is the #N/A error value"
+   },
+   {
+    "name": "ISNONTEXT",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is not text"
+   },
+   {
+    "name": "ISNUMBER",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is a number"
+   },
+   {
+    "name": "ISODD",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the number is odd"
+   },
+   {
+    "name": "ISOMITTED",
+    "slug": "isomitted",
+    "since": "2024",
+    "en": "Checks whether the value in a LAMBDA is missing and returns TRUE or FALSE"
+   },
+   {
+    "name": "ISREF",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is a reference"
+   },
+   {
+    "name": "ISTEXT",
+    "slug": "is-functions",
+    "since": null,
+    "en": "Returns TRUE if the value is text"
+   },
+   {
+    "name": "N",
+    "slug": "n",
+    "since": null,
+    "en": "Returns a value converted to a number"
+   },
+   {
+    "name": "NA",
+    "slug": "na",
+    "since": null,
+    "en": "Returns the error value #N/A"
+   },
+   {
+    "name": "SHEET",
+    "slug": "sheet",
+    "since": "2013",
+    "en": "Returns the sheet number of the referenced sheet"
+   },
+   {
+    "name": "SHEETS",
+    "slug": "sheets",
+    "since": "2013",
+    "en": "Returns the number of sheets in a reference"
+   },
+   {
+    "name": "STOCKHISTORY</a> (Microsoft 365)</td> <td>Retrieves historical data about a financial instrument</td> </tr> <tr> <td><a href=\"functions/type-function\" data-linktype=\"relative-path\">TYPE",
+    "slug": "stockhistory",
+    "since": null,
+    "en": "Returns a number indicating the data type of a value"
+   }
+  ]
+ },
+ "logical-functions": {
+  "title": "Logical functions",
+  "items": [
+   {
+    "name": "AND",
+    "slug": "and",
+    "since": null,
+    "en": "Returns TRUE if all of its arguments are TRUE"
+   },
+   {
+    "name": "BYCOL</a> <a href=\"functions/isomitted-function\" data-linktype=\"relative-path\">function",
+    "slug": "bycol",
+    "since": "2024",
+    "en": "Applies a LAMBDA to each column and returns an array of the results"
+   },
+   {
+    "name": "BYROW",
+    "slug": "byrow",
+    "since": "2024",
+    "en": "Applies a LAMBDA to each row and returns an array of the results"
+   },
+   {
+    "name": "FALSE",
+    "slug": "false",
+    "since": null,
+    "en": "Returns the logical value FALSE"
+   },
+   {
+    "name": "IF",
+    "slug": "if",
+    "since": null,
+    "en": "Specifies a logical test to perform"
+   },
+   {
+    "name": "IFERROR",
+    "slug": "iferror",
+    "since": null,
+    "en": "Returns a value you specify if a formula evaluates to an error; otherwise, returns the result of the formula"
+   },
+   {
+    "name": "IFNA",
+    "slug": "ifna",
+    "since": "2013",
+    "en": "Returns the value you specify if the expression resolves to #N/A, otherwise returns the result of the expression"
+   },
+   {
+    "name": "IFS",
+    "slug": "ifs",
+    "since": "2019",
+    "en": "Checks whether one or more conditions are met and returns a value that corresponds to the first TRUE condition."
+   },
+   {
+    "name": "LAMBDA",
+    "slug": "lambda",
+    "since": "2024",
+    "en": "Create custom, reusable functions and call them by a friendly name"
+   },
+   {
+    "name": "LET",
+    "slug": "let",
+    "since": "2021",
+    "en": "Assigns names to calculation results"
+   },
+   {
+    "name": "MAKEARRAY",
+    "slug": "makearray",
+    "since": "2024",
+    "en": "Returns a calculated array of a specified row and column size, by applying a LAMBDA"
+   },
+   {
+    "name": "MAP",
+    "slug": "map",
+    "since": "2024",
+    "en": "Returns an array formed by mapping each value in the array(s) to a new value by applying a LAMBDA to create a new value"
+   },
+   {
+    "name": "NOT",
+    "slug": "not",
+    "since": null,
+    "en": "Reverses the logic of its argument"
+   },
+   {
+    "name": "OR",
+    "slug": "or",
+    "since": null,
+    "en": "Returns TRUE if any argument is TRUE"
+   },
+   {
+    "name": "REDUCE",
+    "slug": "reduce",
+    "since": "2024",
+    "en": "Reduces an array to an accumulated value by applying a LAMBDA to each value and returning the total value in the accumulator"
+   },
+   {
+    "name": "SCAN",
+    "slug": "scan",
+    "since": "2024",
+    "en": "Scans an array by applying a LAMBDA to each value and returns an array that has each intermediate value"
+   },
+   {
+    "name": "SWITCH",
+    "slug": "switch",
+    "since": "2016",
+    "en": "Evaluates an expression against a list of values and returns the result corresponding to the first matching value. If there is no match, an optional default value may be returned."
+   },
+   {
+    "name": "TRUE",
+    "slug": "true",
+    "since": null,
+    "en": "Returns the logical value TRUE"
+   },
+   {
+    "name": "XOR",
+    "slug": "xor",
+    "since": "2013",
+    "en": "Returns a logical exclusive OR of all arguments"
+   }
+  ]
+ },
+ "lookup-and-reference-functions": {
+  "title": "Lookup and reference functions",
+  "items": [
+   {
+    "name": "ADDRESS",
+    "slug": "address",
+    "since": null,
+    "en": "Returns a reference as text to a single cell in a worksheet"
+   },
+   {
+    "name": "AREAS",
+    "slug": "areas",
+    "since": null,
+    "en": "Returns the number of areas in a reference"
+   },
+   {
+    "name": "CHOOSE",
+    "slug": "choose",
+    "since": null,
+    "en": "Chooses a value from a list of values"
+   },
+   {
+    "name": "CHOOSECOLS",
+    "slug": "choosecols",
+    "since": "2024",
+    "en": "Returns the specified columns from an array"
+   },
+   {
+    "name": "CHOOSEROWS",
+    "slug": "chooserows",
+    "since": "2024",
+    "en": "Returns the specified rows from an array"
+   },
+   {
+    "name": "COLUMN",
+    "slug": "column",
+    "since": null,
+    "en": "Returns the column number of a reference"
+   },
+   {
+    "name": "COLUMNS",
+    "slug": "columns",
+    "since": null,
+    "en": "Returns the number of columns in a reference"
+   },
+   {
+    "name": "DROP",
+    "slug": "drop",
+    "since": "2024",
+    "en": "Excludes a specified number of rows or columns from the start or end of an array"
+   },
+   {
+    "name": "EXPAND",
+    "slug": "expand",
+    "since": "2024",
+    "en": "Expands or pads an array to specified row and column dimensions"
+   },
+   {
+    "name": "FILTER",
+    "slug": "filter",
+    "since": "2021",
+    "en": "Filters a range of data based on criteria you define"
+   },
+   {
+    "name": "FORMULATEXT",
+    "slug": "formulatext",
+    "since": "2013",
+    "en": "Returns the formula at the given reference as text"
+   },
+   {
+    "name": "GETPIVOTDATA",
+    "slug": "getpivotdata",
+    "since": null,
+    "en": "Returns data stored in a PivotTable report"
+   },
+   {
+    "name": "GROUPBY</a> (Microsoft 365)</td> <td>Helps a user group, aggregate, sort, and filter data based on the fields you specify</td> </tr> <tr> <td><a href=\"functions/hlookup-function\" data-linktype=\"relative-path\">HLOOKUP",
+    "slug": "groupby",
+    "since": null,
+    "en": "Looks in the top row of an array and returns the value of the indicated cell"
+   },
+   {
+    "name": "HSTACK",
+    "slug": "hstack",
+    "since": "2024",
+    "en": "Appends arrays horizontally and in sequence to return a larger array"
+   },
+   {
+    "name": "HYPERLINK",
+    "slug": "hyperlink",
+    "since": null,
+    "en": "Creates a shortcut or jump that opens a document stored on a network server, an intranet, or the Internet"
+   },
+   {
+    "name": "IMAGE",
+    "slug": "image",
+    "since": "2024",
+    "en": "Returns an image from a given source"
+   },
+   {
+    "name": "INDEX",
+    "slug": "index",
+    "since": null,
+    "en": "Uses an index to choose a value from a reference or array"
+   },
+   {
+    "name": "INDIRECT",
+    "slug": "indirect",
+    "since": null,
+    "en": "Returns a reference indicated by a text value"
+   },
+   {
+    "name": "LOOKUP",
+    "slug": "lookup",
+    "since": null,
+    "en": "Looks up values in a vector or array"
+   },
+   {
+    "name": "MATCH",
+    "slug": "match",
+    "since": null,
+    "en": "Looks up values in a reference or array"
+   },
+   {
+    "name": "OFFSET",
+    "slug": "offset",
+    "since": null,
+    "en": "Returns a reference offset from a given reference"
+   },
+   {
+    "name": "PIVOTBY</a> (Microsoft 365)</td> <td>Helps a user group, aggregate, sort, and filter data based on the row and column fields that you specify</td> </tr> <tr> <td><a href=\"functions/row-function\" data-linktype=\"relative-path\">ROW",
+    "slug": "pivotby",
+    "since": null,
+    "en": "Returns the row number of a reference"
+   },
+   {
+    "name": "ROWS",
+    "slug": "rows",
+    "since": null,
+    "en": "Returns the number of rows in a reference"
+   },
+   {
+    "name": "RTD",
+    "slug": "rtd",
+    "since": null,
+    "en": "Retrieves real-time data from a program that supports COM automation"
+   },
+   {
+    "name": "SORT",
+    "slug": "sort",
+    "since": "2021",
+    "en": "Sorts the contents of a range or array"
+   },
+   {
+    "name": "SORTBY",
+    "slug": "sortby",
+    "since": "2021",
+    "en": "Sorts the contents of a range or array based on the values in a corresponding range or array"
+   },
+   {
+    "name": "TAKE",
+    "slug": "take",
+    "since": "2024",
+    "en": "Returns a specified number of contiguous rows or columns from the start or end of an array"
+   },
+   {
+    "name": "TOCOL",
+    "slug": "tocol",
+    "since": "2024",
+    "en": "Returns the array in a single column"
+   },
+   {
+    "name": "TOROW",
+    "slug": "torow",
+    "since": "2024",
+    "en": "Returns the array in a single row"
+   },
+   {
+    "name": "TRANSPOSE",
+    "slug": "transpose",
+    "since": null,
+    "en": "Returns the transpose of an array"
+   },
+   {
+    "name": "TRIMRANGE</a> (Microsoft 365)</td> <td>Scans in from the edges of a range or array until it finds a non-blank cell (or value), it then excludes those blank rows or columns</td> </tr> <tr> <td><a href=\"functions/unique-function\" data-linktype=\"relative-path\">UNIQUE",
+    "slug": "trimrange",
+    "since": "2021",
+    "en": "Returns a list of unique values in a list or range"
+   },
+   {
+    "name": "VLOOKUP",
+    "slug": "vlookup",
+    "since": null,
+    "en": "Looks in the first column of an array and moves across the row to return the value of a cell"
+   },
+   {
+    "name": "VSTACK",
+    "slug": "vstack",
+    "since": "2024",
+    "en": "Appends arrays vertically and in sequence to return a larger array"
+   },
+   {
+    "name": "WRAPCOLS",
+    "slug": "wrapcols",
+    "since": "2024",
+    "en": "Wraps the provided row or column of values by columns after a specified number of elements"
+   },
+   {
+    "name": "WRAPROWS",
+    "slug": "wraprows",
+    "since": "2024",
+    "en": "Wraps the provided row or column of values by rows after a specified number of elements"
+   },
+   {
+    "name": "XLOOKUP",
+    "slug": "xlookup",
+    "since": "2021",
+    "en": "Searches a range or an array, and returns an item corresponding to the first match it finds. If a match doesn't exist, then XLOOKUP can return the closest (approximate) match."
+   },
+   {
+    "name": "XMATCH",
+    "slug": "xmatch",
+    "since": "2021",
+    "en": "Returns the relative position of an item in an array or range of cells."
+   }
+  ]
+ },
+ "math-and-trigonometry-functions": {
+  "title": "Math and trigonometry functions",
+  "items": [
+   {
+    "name": "ABS",
+    "slug": "abs",
+    "since": null,
+    "en": "Returns the absolute value of a number"
+   },
+   {
+    "name": "ACOS",
+    "slug": "acos",
+    "since": null,
+    "en": "Returns the arccosine of a number"
+   },
+   {
+    "name": "ACOSH",
+    "slug": "acosh",
+    "since": null,
+    "en": "Returns the inverse hyperbolic cosine of a number"
+   },
+   {
+    "name": "ACOT",
+    "slug": "acot",
+    "since": "2013",
+    "en": "Returns the arccotangent of a number"
+   },
+   {
+    "name": "ACOTH",
+    "slug": "acoth",
+    "since": "2013",
+    "en": "Returns the hyperbolic arccotangent of a number"
+   },
+   {
+    "name": "AGGREGATE",
+    "slug": "aggregate",
+    "since": null,
+    "en": "Returns an aggregate in a list or database"
+   },
+   {
+    "name": "ARABIC",
+    "slug": "arabic",
+    "since": null,
+    "en": "Converts a Roman number to Arabic, as a number"
+   },
+   {
+    "name": "ASIN",
+    "slug": "asin",
+    "since": null,
+    "en": "Returns the arcsine of a number"
+   },
+   {
+    "name": "ASINH",
+    "slug": "asinh",
+    "since": null,
+    "en": "Returns the inverse hyperbolic sine of a number"
+   },
+   {
+    "name": "ATAN",
+    "slug": "atan",
+    "since": null,
+    "en": "Returns the arctangent of a number"
+   },
+   {
+    "name": "ATAN2",
+    "slug": "atan2",
+    "since": null,
+    "en": "Returns the arctangent from x- and y-coordinates"
+   },
+   {
+    "name": "ATANH",
+    "slug": "atanh",
+    "since": null,
+    "en": "Returns the inverse hyperbolic tangent of a number"
+   },
+   {
+    "name": "BASE",
+    "slug": "base",
+    "since": "2013",
+    "en": "Converts a number into a text representation with the given radix (base)"
+   },
+   {
+    "name": "CEILING",
+    "slug": "ceiling",
+    "since": null,
+    "en": "Rounds a number to the nearest integer or to the nearest multiple of significance"
+   },
+   {
+    "name": "CEILING.MATH",
+    "slug": "ceiling-math",
+    "since": "2013",
+    "en": "Rounds a number up, to the nearest integer or to the nearest multiple of significance"
+   },
+   {
+    "name": "CEILING.PRECISE",
+    "slug": "ceiling-precise",
+    "since": null,
+    "en": "Rounds a number the nearest integer or to the nearest multiple of significance. Regardless of the sign of the number, the number is rounded up."
+   },
+   {
+    "name": "COMBIN",
+    "slug": "combin",
+    "since": null,
+    "en": "Returns the number of combinations for a given number of objects"
+   },
+   {
+    "name": "COMBINA",
+    "slug": "combina",
+    "since": "2013",
+    "en": "Returns the number of combinations with repetitions for a given number of items"
+   },
+   {
+    "name": "COS",
+    "slug": "cos",
+    "since": null,
+    "en": "Returns the cosine of a number"
+   },
+   {
+    "name": "COSH",
+    "slug": "cosh",
+    "since": null,
+    "en": "Returns the hyperbolic cosine of a number"
+   },
+   {
+    "name": "COT",
+    "slug": "cot",
+    "since": "2013",
+    "en": "Returns the cotangent of an angle"
+   },
+   {
+    "name": "COTH",
+    "slug": "coth",
+    "since": "2013",
+    "en": "Returns the hyperbolic cotangent of a number"
+   },
+   {
+    "name": "CSC",
+    "slug": "csc",
+    "since": "2013",
+    "en": "Returns the cosecant of an angle"
+   },
+   {
+    "name": "CSCH",
+    "slug": "csch",
+    "since": "2013",
+    "en": "Returns the hyperbolic cosecant of an angle"
+   },
+   {
+    "name": "DECIMAL",
+    "slug": "decimal",
+    "since": "2013",
+    "en": "Converts a text representation of a number in a given base into a decimal number"
+   },
+   {
+    "name": "DEGREES",
+    "slug": "degrees",
+    "since": null,
+    "en": "Converts radians to degrees"
+   },
+   {
+    "name": "EVEN",
+    "slug": "even",
+    "since": null,
+    "en": "Rounds a number up to the nearest even integer"
+   },
+   {
+    "name": "EXP",
+    "slug": "exp",
+    "since": null,
+    "en": "Returns <em>e</em> raised to the power of a given number"
+   },
+   {
+    "name": "FACT",
+    "slug": "fact",
+    "since": null,
+    "en": "Returns the factorial of a number"
+   },
+   {
+    "name": "FACTDOUBLE",
+    "slug": "factdouble",
+    "since": null,
+    "en": "Returns the double factorial of a number"
+   },
+   {
+    "name": "FLOOR",
+    "slug": "floor",
+    "since": null,
+    "en": "Rounds a number down, toward zero"
+   },
+   {
+    "name": "FLOOR.MATH",
+    "slug": "floor-math",
+    "since": "2013",
+    "en": "Rounds a number down, to the nearest integer or to the nearest multiple of significance"
+   },
+   {
+    "name": "FLOOR.PRECISE",
+    "slug": "floor-precise",
+    "since": null,
+    "en": "Rounds a number down to the nearest integer or to the nearest multiple of significance. Regardless of the sign of the number, the number is rounded down."
+   },
+   {
+    "name": "GCD",
+    "slug": "gcd",
+    "since": null,
+    "en": "Returns the greatest common divisor"
+   },
+   {
+    "name": "INT",
+    "slug": "int",
+    "since": null,
+    "en": "Rounds a number down to the nearest integer"
+   },
+   {
+    "name": "ISO.CEILING",
+    "slug": "iso-ceiling",
+    "since": "2013",
+    "en": "Returns a number that is rounded up to the nearest integer or to the nearest multiple of significance"
+   },
+   {
+    "name": "LCM",
+    "slug": "lcm",
+    "since": null,
+    "en": "Returns the least common multiple"
+   },
+   {
+    "name": "LET",
+    "slug": "let",
+    "since": "2021",
+    "en": "Assigns names to calculation results to allow storing intermediate calculations, values, or defining names inside a formula"
+   },
+   {
+    "name": "LN",
+    "slug": "ln",
+    "since": null,
+    "en": "Returns the natural logarithm of a number"
+   },
+   {
+    "name": "LOG",
+    "slug": "log",
+    "since": null,
+    "en": "Returns the logarithm of a number to a specified base"
+   },
+   {
+    "name": "LOG10",
+    "slug": "log10",
+    "since": null,
+    "en": "Returns the base-10 logarithm of a number"
+   },
+   {
+    "name": "MDETERM",
+    "slug": "mdeterm",
+    "since": null,
+    "en": "Returns the matrix determinant of an array"
+   },
+   {
+    "name": "MINVERSE",
+    "slug": "minverse",
+    "since": null,
+    "en": "Returns the matrix inverse of an array"
+   },
+   {
+    "name": "MMULT",
+    "slug": "mmult",
+    "since": null,
+    "en": "Returns the matrix product of two arrays"
+   },
+   {
+    "name": "MOD",
+    "slug": "mod",
+    "since": null,
+    "en": "Returns the remainder from division"
+   },
+   {
+    "name": "MROUND",
+    "slug": "mround",
+    "since": null,
+    "en": "Returns a number rounded to the desired multiple"
+   },
+   {
+    "name": "MULTINOMIAL",
+    "slug": "multinomial",
+    "since": null,
+    "en": "Returns the multinomial of a set of numbers"
+   },
+   {
+    "name": "MUNIT",
+    "slug": "munit",
+    "since": "2013",
+    "en": "Returns the unit matrix or the specified dimension"
+   },
+   {
+    "name": "ODD",
+    "slug": "odd",
+    "since": null,
+    "en": "Rounds a number up to the nearest odd integer"
+   },
+   {
+    "name": "PERCENTOF</a> (Microsoft 365)</td> <td>Sums the values in the subset and divides it by all the values</td> </tr> <tr> <td><a href=\"functions/pi-function\" data-linktype=\"relative-path\">PI",
+    "slug": "percentof",
+    "since": null,
+    "en": "Returns the value of pi"
+   },
+   {
+    "name": "POWER",
+    "slug": "power",
+    "since": null,
+    "en": "Returns the result of a number raised to a power"
+   },
+   {
+    "name": "PRODUCT",
+    "slug": "product",
+    "since": null,
+    "en": "Multiplies its arguments"
+   },
+   {
+    "name": "QUOTIENT",
+    "slug": "quotient",
+    "since": null,
+    "en": "Returns the integer portion of a division"
+   },
+   {
+    "name": "RADIANS",
+    "slug": "radians",
+    "since": null,
+    "en": "Converts degrees to radians"
+   },
+   {
+    "name": "RAND",
+    "slug": "rand",
+    "since": null,
+    "en": "Returns a random number between 0 and 1"
+   },
+   {
+    "name": "RANDARRA",
+    "slug": "randarray",
+    "since": "2021",
+    "en": "Returns an array of random numbers between 0 and 1. However, you can specify the number of rows and columns to fill, minimum and maximum values, and whether to return whole numbers or decimal values."
+   },
+   {
+    "name": "RANDBETWEEN",
+    "slug": "randbetween",
+    "since": null,
+    "en": "Returns a random number between the numbers you specify"
+   },
+   {
+    "name": "ROMAN",
+    "slug": "roman",
+    "since": null,
+    "en": "Converts an Arabic numeral to Roman, as text"
+   },
+   {
+    "name": "ROUND",
+    "slug": "round",
+    "since": null,
+    "en": "Rounds a number to a specified number of digits"
+   },
+   {
+    "name": "ROUNDDOWN",
+    "slug": "rounddown",
+    "since": null,
+    "en": "Rounds a number down, toward zero"
+   },
+   {
+    "name": "ROUNDUP",
+    "slug": "roundup",
+    "since": null,
+    "en": "Rounds a number up, away from zero"
+   },
+   {
+    "name": "SEC",
+    "slug": "sec",
+    "since": "2013",
+    "en": "Returns the secant of an angle"
+   },
+   {
+    "name": "SECH",
+    "slug": "sech",
+    "since": "2013",
+    "en": "Returns the hyperbolic secant of an angle"
+   },
+   {
+    "name": "SERIESSUM",
+    "slug": "seriessum",
+    "since": null,
+    "en": "Returns the sum of a power series based on the formula"
+   },
+   {
+    "name": "SEQUENCE</a>(2021)</td> <td>Generates a list of sequential numbers in an array, such as 1, 2, 3, 4</td> </tr> <tr> <td><a href=\"functions/sign-function\" data-linktype=\"relative-path\">SIGN",
+    "slug": "sequence",
+    "since": null,
+    "en": "Returns the sign of a number"
+   },
+   {
+    "name": "SIN",
+    "slug": "sin",
+    "since": null,
+    "en": "Returns the sine of the given angle"
+   },
+   {
+    "name": "SINH",
+    "slug": "sinh",
+    "since": null,
+    "en": "Returns the hyperbolic sine of a number"
+   },
+   {
+    "name": "SQRT",
+    "slug": "sqrt",
+    "since": null,
+    "en": "Returns a positive square root"
+   },
+   {
+    "name": "SQRTPI",
+    "slug": "sqrtpi",
+    "since": null,
+    "en": "Returns the square root of (number * pi)"
+   },
+   {
+    "name": "SUBTOTAL",
+    "slug": "subtotal",
+    "since": null,
+    "en": "Returns a subtotal in a list or database"
+   },
+   {
+    "name": "SUM",
+    "slug": "sum",
+    "since": null,
+    "en": "Adds its arguments"
+   },
+   {
+    "name": "SUMIF",
+    "slug": "sumif",
+    "since": null,
+    "en": "Adds the cells specified by a given criteria"
+   },
+   {
+    "name": "SUMIFS",
+    "slug": "sumifs",
+    "since": "2019",
+    "en": "Adds the cells in a range that meet multiple criteria"
+   },
+   {
+    "name": "SUMPRODUCT",
+    "slug": "sumproduct",
+    "since": null,
+    "en": "Returns the sum of the products of corresponding array components"
+   },
+   {
+    "name": "SUMSQ",
+    "slug": "sumsq",
+    "since": null,
+    "en": "Returns the sum of the squares of the arguments"
+   },
+   {
+    "name": "SUMX2MY2",
+    "slug": "sumx2my2",
+    "since": null,
+    "en": "Returns the sum of the difference of squares of corresponding values in two arrays"
+   },
+   {
+    "name": "SUMX2PY2",
+    "slug": "sumx2py2",
+    "since": null,
+    "en": "Returns the sum of the sum of squares of corresponding values in two arrays"
+   },
+   {
+    "name": "SUMXMY2",
+    "slug": "sumxmy2",
+    "since": null,
+    "en": "Returns the sum of squares of differences of corresponding values in two arrays"
+   },
+   {
+    "name": "TAN",
+    "slug": "tan",
+    "since": null,
+    "en": "Returns the tangent of a number"
+   },
+   {
+    "name": "TANH",
+    "slug": "tanh",
+    "since": null,
+    "en": "Returns the hyperbolic tangent of a number"
+   },
+   {
+    "name": "TRUNC",
+    "slug": "trunc",
+    "since": null,
+    "en": "Truncates a number to an integer"
+   }
+  ]
+ },
+ "statistical-functions": {
+  "title": "Statistical functions",
+  "items": [
+   {
+    "name": "AVEDEV",
+    "slug": "avedev",
+    "since": null,
+    "en": "Returns the average of the absolute deviations of data points from their mean"
+   },
+   {
+    "name": "AVERAGE",
+    "slug": "average",
+    "since": null,
+    "en": "Returns the average of its arguments"
+   },
+   {
+    "name": "AVERAGEA",
+    "slug": "averagea",
+    "since": null,
+    "en": "Returns the average of its arguments, including numbers, text, and logical values"
+   },
+   {
+    "name": "AVERAGEIF",
+    "slug": "averageif",
+    "since": null,
+    "en": "Returns the average (arithmetic mean) of all the cells in a range that meet a given criteria"
+   },
+   {
+    "name": "AVERAGEIFS",
+    "slug": "averageifs",
+    "since": "2019",
+    "en": "Returns the average (arithmetic mean) of all cells that meet multiple criteria"
+   },
+   {
+    "name": "BETA.DIST",
+    "slug": "beta-dist",
+    "since": "2010",
+    "en": "Returns the beta cumulative distribution function"
+   },
+   {
+    "name": "BETA.INV",
+    "slug": "beta-inv",
+    "since": "2010",
+    "en": "Returns the inverse of the cumulative distribution function for a specified beta distribution"
+   },
+   {
+    "name": "BINOM.DIST",
+    "slug": "binom-dist",
+    "since": "2010",
+    "en": "Returns the individual term binomial distribution probability"
+   },
+   {
+    "name": "BINOM.DIST.RANGE",
+    "slug": "binom-dist-range",
+    "since": "2013",
+    "en": "Returns the probability of a trial result using a binomial distribution"
+   },
+   {
+    "name": "BINOM.INV",
+    "slug": "binom-inv",
+    "since": "2010",
+    "en": "Returns the smallest value for which the cumulative binomial distribution is less than or equal to a criterion value"
+   },
+   {
+    "name": "CHISQ.DIST",
+    "slug": "chisq-dist",
+    "since": "2010",
+    "en": "Returns the cumulative beta probability density function"
+   },
+   {
+    "name": "CHISQ.DIST.RT",
+    "slug": "chisq-dist-rt",
+    "since": "2010",
+    "en": "Returns the one-tailed probability of the chi-squared distribution"
+   },
+   {
+    "name": "CHISQ.INV",
+    "slug": "chisq-inv",
+    "since": "2010",
+    "en": "Returns the cumulative beta probability density function"
+   },
+   {
+    "name": "CHISQ.INV.RT",
+    "slug": "chisq-inv-rt",
+    "since": "2010",
+    "en": "Returns the inverse of the one-tailed probability of the chi-squared distribution"
+   },
+   {
+    "name": "CHISQ.TEST",
+    "slug": "chisq-test",
+    "since": "2010",
+    "en": "Returns the test for independence"
+   },
+   {
+    "name": "CONFIDENCE.NORM",
+    "slug": "confidence-norm",
+    "since": "2010",
+    "en": "Returns the confidence interval for a population mean"
+   },
+   {
+    "name": "CONFIDENCE.T",
+    "slug": "confidence-t",
+    "since": "2010",
+    "en": "Returns the confidence interval for a population mean, using a Student's t distribution"
+   },
+   {
+    "name": "CORREL",
+    "slug": "correl",
+    "since": null,
+    "en": "Returns the correlation coefficient between two data sets"
+   },
+   {
+    "name": "COUNT",
+    "slug": "count",
+    "since": null,
+    "en": "Counts how many numbers are in the list of arguments"
+   },
+   {
+    "name": "COUNTA",
+    "slug": "counta",
+    "since": null,
+    "en": "Counts how many values are in the list of arguments"
+   },
+   {
+    "name": "COUNTBLANK",
+    "slug": "countblank",
+    "since": null,
+    "en": "Counts the number of blank cells within a range"
+   },
+   {
+    "name": "COUNTIF",
+    "slug": "use-the-countif-function-in-microsoft-excel",
+    "since": null,
+    "en": "Counts the number of cells within a range that meet the given criteria"
+   },
+   {
+    "name": "COUNTIFS",
+    "slug": "countifs",
+    "since": "2019",
+    "en": "Counts the number of cells within a range that meet multiple criteria"
+   },
+   {
+    "name": "COVARIANCE.P",
+    "slug": "covariance-p",
+    "since": "2010",
+    "en": "Returns covariance, the average of the products of paired deviations"
+   },
+   {
+    "name": "COVARIANCE.S",
+    "slug": "covariance-s",
+    "since": "2010",
+    "en": "Returns the sample covariance, the average of the products deviations for each data point pair in two data sets"
+   },
+   {
+    "name": "DEVSQ",
+    "slug": "devsq",
+    "since": null,
+    "en": "Returns the sum of squares of deviations"
+   },
+   {
+    "name": "EXPON.DIST",
+    "slug": "expon-dist",
+    "since": "2010",
+    "en": "Returns the exponential distribution"
+   },
+   {
+    "name": "F.DIST",
+    "slug": "f-dist",
+    "since": "2010",
+    "en": "Returns the F probability distribution"
+   },
+   {
+    "name": "F.DIST.RT",
+    "slug": "f-dist-rt",
+    "since": "2010",
+    "en": "Returns the F probability distribution"
+   },
+   {
+    "name": "F.INV",
+    "slug": "f-inv",
+    "since": "2010",
+    "en": "Returns the inverse of the F probability distribution"
+   },
+   {
+    "name": "F.INV.RT",
+    "slug": "f-inv-rt",
+    "since": "2010",
+    "en": "Returns the inverse of the F probability distribution"
+   },
+   {
+    "name": "F.TEST",
+    "slug": "f-test",
+    "since": "2010",
+    "en": "Returns the result of an F-test"
+   },
+   {
+    "name": "FISHER",
+    "slug": "fisher",
+    "since": null,
+    "en": "Returns the Fisher transformation"
+   },
+   {
+    "name": "FISHERINV",
+    "slug": "fisherinv",
+    "since": null,
+    "en": "Returns the inverse of the Fisher transformation"
+   },
+   {
+    "name": "FORECAST",
+    "slug": "forecast-and-forecast-linear-functions",
+    "since": null,
+    "en": "Returns a value along a linear trend Note: In Excel 2016, this function is replaced with <a href=\"forecasting-functions-reference#_forecast.linear\" data-linktype=\"relative-path\">FORECAST.LINEAR</a> as part of the new <a href=\"forecasting-fu"
+   },
+   {
+    "name": "FORECAST.ETS",
+    "slug": "forecasting-functions-reference#_forecast.ets",
+    "since": "2016",
+    "en": "Returns a future value based on existing (historical) values by using the AAA version of the Exponential Smoothing (ETS) algorithm"
+   },
+   {
+    "name": "FORECAST.ETS.CONFINT",
+    "slug": "forecasting-functions-reference#_forecast.ets.confint",
+    "since": "2016",
+    "en": "Returns a confidence interval for the forecast value at the specified target date"
+   },
+   {
+    "name": "FORECAST.ETS.SEASONALITY",
+    "slug": "forecasting-functions-reference#_forecast.ets.seasonality",
+    "since": "2016",
+    "en": "Returns the length of the repetitive pattern Excel detects for the specified time series"
+   },
+   {
+    "name": "FORECAST.ETS.STAT",
+    "slug": "forecasting-functions-reference#_forecast.ets.stat",
+    "since": "2016",
+    "en": "Returns a statistical value as a result of time series forecasting"
+   },
+   {
+    "name": "FORECAST.LINEAR",
+    "slug": "forecasting-functions-reference#_forecast.linear",
+    "since": "2016",
+    "en": "Returns a future value based on existing values"
+   },
+   {
+    "name": "FREQUENCY",
+    "slug": "frequency",
+    "since": null,
+    "en": "Returns a frequency distribution as a vertical array"
+   },
+   {
+    "name": "GAMMA",
+    "slug": "gamma",
+    "since": "2013",
+    "en": "Returns the Gamma function value"
+   },
+   {
+    "name": "GAMMA.DIST",
+    "slug": "gamma-dist",
+    "since": "2010",
+    "en": "Returns the gamma distribution"
+   },
+   {
+    "name": "GAMMA.INV",
+    "slug": "gamma-inv",
+    "since": "2010",
+    "en": "Returns the inverse of the gamma cumulative distribution"
+   },
+   {
+    "name": "GAMMALN",
+    "slug": "gammaln",
+    "since": null,
+    "en": "Returns the natural logarithm of the gamma function, Γ(x)"
+   },
+   {
+    "name": "GAMMALN.PRECISE",
+    "slug": "gammaln-precise",
+    "since": "2010",
+    "en": "Returns the natural logarithm of the gamma function, Γ(x)"
+   },
+   {
+    "name": "GAUSS",
+    "slug": "gauss",
+    "since": "2013",
+    "en": "Returns 0.5 less than the standard normal cumulative distribution"
+   },
+   {
+    "name": "GEOMEAN",
+    "slug": "geomean",
+    "since": null,
+    "en": "Returns the geometric mean"
+   },
+   {
+    "name": "GROWTH",
+    "slug": "growth",
+    "since": null,
+    "en": "Returns values along an exponential trend"
+   },
+   {
+    "name": "HARMEAN",
+    "slug": "harmean",
+    "since": null,
+    "en": "Returns the harmonic mean"
+   },
+   {
+    "name": "HYPGEOM.DIST",
+    "slug": "hypgeom-dist",
+    "since": null,
+    "en": "Returns the hypergeometric distribution"
+   },
+   {
+    "name": "INTERCEPT",
+    "slug": "intercept",
+    "since": null,
+    "en": "Returns the intercept of the linear regression line"
+   },
+   {
+    "name": "KURT",
+    "slug": "kurt",
+    "since": null,
+    "en": "Returns the kurtosis of a data set"
+   },
+   {
+    "name": "LARGE",
+    "slug": "large",
+    "since": null,
+    "en": "Returns the k-th largest value in a data set"
+   },
+   {
+    "name": "LINEST",
+    "slug": "linest",
+    "since": null,
+    "en": "Returns the parameters of a linear trend"
+   },
+   {
+    "name": "LOGEST",
+    "slug": "logest",
+    "since": null,
+    "en": "Returns the parameters of an exponential trend"
+   },
+   {
+    "name": "LOGNORM.DIST",
+    "slug": "lognorm-dist",
+    "since": "2010",
+    "en": "Returns the cumulative lognormal distribution"
+   },
+   {
+    "name": "LOGNORM.INV",
+    "slug": "lognorm-inv",
+    "since": "2010",
+    "en": "Returns the inverse of the lognormal cumulative distribution"
+   },
+   {
+    "name": "MAX",
+    "slug": "max",
+    "since": null,
+    "en": "Returns the maximum value in a list of arguments"
+   },
+   {
+    "name": "MAXA",
+    "slug": "maxa",
+    "since": null,
+    "en": "Returns the maximum value in a list of arguments, including numbers, text, and logical values"
+   },
+   {
+    "name": "MAXIFS",
+    "slug": "maxifs",
+    "since": "2019",
+    "en": "Returns the maximum value among cells specified by a given set of conditions or criteria"
+   },
+   {
+    "name": "MEDIAN",
+    "slug": "median",
+    "since": null,
+    "en": "Returns the median of the given numbers"
+   },
+   {
+    "name": "MIN",
+    "slug": "min",
+    "since": null,
+    "en": "Returns the minimum value in a list of arguments"
+   },
+   {
+    "name": "MINA",
+    "slug": "mina",
+    "since": null,
+    "en": "Returns the smallest value in a list of arguments, including numbers, text, and logical values"
+   },
+   {
+    "name": "MINIFS",
+    "slug": "minifs",
+    "since": "2019",
+    "en": "Returns the minimum value among cells specified by a given set of conditions or criteria."
+   },
+   {
+    "name": "MODE.MULT",
+    "slug": "mode-mult",
+    "since": "2010",
+    "en": "Returns a vertical array of the most frequently occurring, or repetitive values in an array or range of data"
+   },
+   {
+    "name": "MODE.SNGL",
+    "slug": "mode-sngl",
+    "since": "2010",
+    "en": "Returns the most common value in a data set"
+   },
+   {
+    "name": "NEGBINOM.DIST",
+    "slug": "negbinom-dist",
+    "since": "2010",
+    "en": "Returns the negative binomial distribution"
+   },
+   {
+    "name": "NORM.DIST",
+    "slug": "norm-dist",
+    "since": "2010",
+    "en": "Returns the normal cumulative distribution"
+   },
+   {
+    "name": "NORM.INV",
+    "slug": "norm-inv",
+    "since": "2010",
+    "en": "Returns the inverse of the normal cumulative distribution"
+   },
+   {
+    "name": "NORM.S.DIST",
+    "slug": "norm-s-dist",
+    "since": "2010",
+    "en": "Returns the standard normal cumulative distribution"
+   },
+   {
+    "name": "NORM.S.INV",
+    "slug": "norm-s-inv",
+    "since": "2010",
+    "en": "Returns the inverse of the standard normal cumulative distribution"
+   },
+   {
+    "name": "PEARSON",
+    "slug": "pearson",
+    "since": null,
+    "en": "Returns the Pearson product moment correlation coefficient"
+   },
+   {
+    "name": "PERCENTILE.EXC",
+    "slug": "percentile-exc",
+    "since": "2010",
+    "en": "Returns the k-th percentile of values in a range, where k is in the range 0..1, exclusive"
+   },
+   {
+    "name": "PERCENTILE.INC",
+    "slug": "percentile-inc",
+    "since": "2010",
+    "en": "Returns the k-th percentile of values in a range"
+   },
+   {
+    "name": "PERCENTRANK.EXC",
+    "slug": "percentrank-exc",
+    "since": "2010",
+    "en": "Returns the rank of a value in a data set as a percentage (0..1, exclusive) of the data set"
+   },
+   {
+    "name": "PERCENTRANK.INC",
+    "slug": "percentrank-inc",
+    "since": "2010",
+    "en": "Returns the percentage rank of a value in a data set"
+   },
+   {
+    "name": "PERMUT",
+    "slug": "permut",
+    "since": null,
+    "en": "Returns the number of permutations for a given number of objects"
+   },
+   {
+    "name": "PERMUTATIONA",
+    "slug": "permutationa",
+    "since": "2013",
+    "en": "Returns the number of permutations for a given number of objects (with repetitions) that can be selected from the total objects"
+   },
+   {
+    "name": "PHI",
+    "slug": "phi",
+    "since": "2013",
+    "en": "Returns the value of the density function for a standard normal distribution"
+   },
+   {
+    "name": "POISSON.DIST",
+    "slug": "poisson-dist",
+    "since": "2010",
+    "en": "Returns the Poisson distribution"
+   },
+   {
+    "name": "PROB",
+    "slug": "prob",
+    "since": null,
+    "en": "Returns the probability that values in a range are between two limits"
+   },
+   {
+    "name": "QUARTILE.EXC",
+    "slug": "quartile-exc",
+    "since": "2010",
+    "en": "Returns the quartile of the data set, based on percentile values from 0..1, exclusive"
+   },
+   {
+    "name": "QUARTILE.INC",
+    "slug": "quartile-inc",
+    "since": "2010",
+    "en": "Returns the quartile of a data set"
+   },
+   {
+    "name": "RANK.AVG",
+    "slug": "rank-avg",
+    "since": "2010",
+    "en": "Returns the rank of a number in a list of numbers"
+   },
+   {
+    "name": "RANK.EQ",
+    "slug": "rank-eq",
+    "since": "2010",
+    "en": "Returns the rank of a number in a list of numbers"
+   },
+   {
+    "name": "RSQ",
+    "slug": "rsq",
+    "since": null,
+    "en": "Returns the square of the Pearson product moment correlation coefficient"
+   },
+   {
+    "name": "SKEW",
+    "slug": "skew",
+    "since": null,
+    "en": "Returns the skewness of a distribution"
+   },
+   {
+    "name": "SKEW.P",
+    "slug": "skew-p",
+    "since": "2013",
+    "en": "Returns the skewness of a distribution based on a population: a characterization of the degree of asymmetry of a distribution around its mean"
+   },
+   {
+    "name": "SLOPE",
+    "slug": "slope",
+    "since": null,
+    "en": "Returns the slope of the linear regression line"
+   },
+   {
+    "name": "SMALL",
+    "slug": "small",
+    "since": null,
+    "en": "Returns the k-th smallest value in a data set"
+   },
+   {
+    "name": "STANDARDIZE",
+    "slug": "standardize",
+    "since": null,
+    "en": "Returns a normalized value"
+   },
+   {
+    "name": "STDEV.P",
+    "slug": "stdev-p",
+    "since": "2010",
+    "en": "Calculates standard deviation based on the entire population"
+   },
+   {
+    "name": "STDEV.S",
+    "slug": "stdev-s",
+    "since": "2010",
+    "en": "Estimates standard deviation based on a sample"
+   },
+   {
+    "name": "STDEVA",
+    "slug": "stdeva",
+    "since": null,
+    "en": "Estimates standard deviation based on a sample, including numbers, text, and logical values"
+   },
+   {
+    "name": "STDEVPA",
+    "slug": "stdevpa",
+    "since": null,
+    "en": "Calculates standard deviation based on the entire population, including numbers, text, and logical values"
+   },
+   {
+    "name": "STEYX",
+    "slug": "steyx",
+    "since": null,
+    "en": "Returns the standard error of the predicted y-value for each x in the regression"
+   },
+   {
+    "name": "T.DIST",
+    "slug": "t-dist",
+    "since": "2010",
+    "en": "Returns the Percentage Points (probability) for the Student t-distribution"
+   },
+   {
+    "name": "T.DIST.2T",
+    "slug": "t-dist-2t",
+    "since": "2010",
+    "en": "Returns the Percentage Points (probability) for the Student t-distribution"
+   },
+   {
+    "name": "T.DIST.RT",
+    "slug": "t-dist-rt",
+    "since": "2010",
+    "en": "Returns the Student's t-distribution"
+   },
+   {
+    "name": "T.INV",
+    "slug": "t-inv",
+    "since": "2010",
+    "en": "Returns the t-value of the Student's t-distribution as a function of the probability and the degrees of freedom"
+   },
+   {
+    "name": "T.INV.2T",
+    "slug": "t-inv-2t",
+    "since": "2010",
+    "en": "Returns the inverse of the Student's t-distribution"
+   },
+   {
+    "name": "T.TEST",
+    "slug": "t-test",
+    "since": "2010",
+    "en": "Returns the probability associated with a Student's t-test"
+   },
+   {
+    "name": "TREND",
+    "slug": "trend",
+    "since": null,
+    "en": "Returns values along a linear trend"
+   },
+   {
+    "name": "TRIMMEAN",
+    "slug": "trimmean",
+    "since": null,
+    "en": "Returns the mean of the interior of a data set"
+   },
+   {
+    "name": "VAR.P",
+    "slug": "var-p",
+    "since": "2010",
+    "en": "Calculates variance based on the entire population"
+   },
+   {
+    "name": "VAR.S",
+    "slug": "var-s",
+    "since": "2010",
+    "en": "Estimates variance based on a sample"
+   },
+   {
+    "name": "VARA",
+    "slug": "vara",
+    "since": null,
+    "en": "Estimates variance based on a sample, including numbers, text, and logical values"
+   },
+   {
+    "name": "VARPA",
+    "slug": "varpa",
+    "since": null,
+    "en": "Calculates variance based on the entire population, including numbers, text, and logical values"
+   },
+   {
+    "name": "WEIBULL.DIST",
+    "slug": "weibull-dist",
+    "since": "2010",
+    "en": "Returns the Weibull distribution"
+   },
+   {
+    "name": "Z.TEST",
+    "slug": "z-test",
+    "since": "2010",
+    "en": "Returns the one-tailed probability-value of a z-test"
+   }
+  ]
+ },
+ "text-functions": {
+  "title": "Text functions",
+  "items": [
+   {
+    "name": "ASC",
+    "slug": "asc",
+    "since": null,
+    "en": "Changes full-width (double-byte) English letters or katakana within a character string to half-width (single-byte) characters"
+   },
+   {
+    "name": "ARRAYTOTEXT",
+    "slug": "arraytotext",
+    "since": "2021",
+    "en": "Returns an array of text values from any specified range"
+   },
+   {
+    "name": "BAHTTEXT",
+    "slug": "bahttext",
+    "since": null,
+    "en": "Converts a number to text, using the ß (baht) currency format"
+   },
+   {
+    "name": "CHAR",
+    "slug": "char",
+    "since": null,
+    "en": "Returns the character specified by the code number"
+   },
+   {
+    "name": "CLEAN",
+    "slug": "clean",
+    "since": null,
+    "en": "Removes all nonprintable characters from text"
+   },
+   {
+    "name": "CODE",
+    "slug": "code",
+    "since": null,
+    "en": "Returns a numeric code for the first character in a text string"
+   },
+   {
+    "name": "CONCAT",
+    "slug": "concat",
+    "since": "2019",
+    "en": "Combines the text from multiple ranges and/or strings, but it doesn't provide the delimiter or IgnoreEmpty arguments."
+   },
+   {
+    "name": "CONCATENATE",
+    "slug": "concatenate",
+    "since": null,
+    "en": "Joins several text items into one text item"
+   },
+   {
+    "name": "DBCS",
+    "slug": "dbcs",
+    "since": "2013",
+    "en": "Changes half-width (single-byte) English letters or katakana within a character string to full-width (double-byte) characters"
+   },
+   {
+    "name": "DETECTLANGUAGE</a> (Microsoft 365)</td> <td>Identifies the language of a specified text</td> </tr> <tr> <td><a href=\"functions/dollar-function\" data-linktype=\"relative-path\">DOLLAR",
+    "slug": "detectlanguage",
+    "since": null,
+    "en": "Converts a number to text, using the $ (dollar) currency format"
+   },
+   {
+    "name": "EXACT",
+    "slug": "exact",
+    "since": null,
+    "en": "Checks to see if two text values are identical"
+   },
+   {
+    "name": "FIND, FINDB",
+    "slug": "c7912941-af2a-4bdf-a553-d0d89b0a0628",
+    "since": null,
+    "en": "Finds one text value within another (case-sensitive)"
+   },
+   {
+    "name": "FIXED",
+    "slug": "fixed",
+    "since": null,
+    "en": "Formats a number as text with a fixed number of decimals"
+   },
+   {
+    "name": "LEFT, LEFTB",
+    "slug": "left",
+    "since": null,
+    "en": "Returns the leftmost characters from a text value"
+   },
+   {
+    "name": "LEN, LENB",
+    "slug": "len",
+    "since": null,
+    "en": "Returns the number of characters in a text string"
+   },
+   {
+    "name": "LOWER",
+    "slug": "lower",
+    "since": null,
+    "en": "Converts text to lowercase"
+   },
+   {
+    "name": "MID, MIDB",
+    "slug": "mid",
+    "since": null,
+    "en": "Returns a specific number of characters from a text string starting at the position you specify"
+   },
+   {
+    "name": "NUMBERVALUE",
+    "slug": "numbervalue",
+    "since": "2013",
+    "en": "Converts text to number in a locale-independent manner"
+   },
+   {
+    "name": "PHONETIC",
+    "slug": "phonetic",
+    "since": null,
+    "en": "Extracts the phonetic (furigana) characters from a text string"
+   },
+   {
+    "name": "PROPER",
+    "slug": "proper",
+    "since": null,
+    "en": "Capitalizes the first letter in each word of a text value"
+   },
+   {
+    "name": "REGEXEXTRACT</a> (Microsoft 365)</td> <td>Extracts strings within the provided text that matches the pattern</td> </tr> <tr> <td><a href=\"functions/regexreplace-function\" data-linktype=\"relative-path\">REGEXREPLACE</a> (Microsoft 365)</td> <td>Replaces strings within the provided text that matches the pattern with replacement</td> </tr> <tr> <td><a href=\"functions/regextest-function\" data-linktype=\"relative-path\">REGEXTEST</a> (Microsoft 365)</td> <td>Determines whether any part of text matches the pattern</td> </tr> <tr> <td><a href=\"functions/replace-function\" data-linktype=\"relative-path\">REPLACE, REPLACEB",
+    "slug": "regexextract",
+    "since": null,
+    "en": "Replaces characters within text"
+   },
+   {
+    "name": "REPT",
+    "slug": "rept",
+    "since": null,
+    "en": "Repeats text a given number of times"
+   },
+   {
+    "name": "RIGHT, RIGHTB",
+    "slug": "right",
+    "since": null,
+    "en": "Returns the rightmost characters from a text value"
+   },
+   {
+    "name": "SEARCH, SEARCHB",
+    "slug": "search",
+    "since": null,
+    "en": "Finds one text value within another (not case-sensitive)"
+   },
+   {
+    "name": "SUBSTITUTE",
+    "slug": "substitute",
+    "since": null,
+    "en": "Substitutes new text for old text in a text string"
+   },
+   {
+    "name": "T",
+    "slug": "t",
+    "since": null,
+    "en": "Converts its arguments to text"
+   },
+   {
+    "name": "TEXT",
+    "slug": "text",
+    "since": null,
+    "en": "Formats a number and converts it to text"
+   },
+   {
+    "name": "TEXTAFTER",
+    "slug": "textafter",
+    "since": "2024",
+    "en": "Returns text that occurs after given character or string"
+   },
+   {
+    "name": "TEXTBEFORE",
+    "slug": "textbefore",
+    "since": "2024",
+    "en": "Returns text that occurs before a given character or string"
+   },
+   {
+    "name": "TEXTJOIN",
+    "slug": "textjoin",
+    "since": "2019",
+    "en": "<strong>Text:</strong> Combines the text from multiple ranges and/or strings"
+   },
+   {
+    "name": "TEXTSPLIT",
+    "slug": "textsplit",
+    "since": "2024",
+    "en": "Splits text strings by using column and row delimiters"
+   },
+   {
+    "name": "TRANSLATE</a> (Microsoft 365)</td> <td>Translates a text from one language to another</td> </tr> <tr> <td><a href=\"functions/trim-function\" data-linktype=\"relative-path\">TRIM",
+    "slug": "translate",
+    "since": null,
+    "en": "Removes spaces from text"
+   },
+   {
+    "name": "UNICHAR",
+    "slug": "unichar",
+    "since": "2013",
+    "en": "Returns the Unicode character that is references by the given numeric value"
+   },
+   {
+    "name": "UNICODE",
+    "slug": "unicode",
+    "since": "2013",
+    "en": "Returns the number (code point) that corresponds to the first character of the text"
+   },
+   {
+    "name": "UPPER",
+    "slug": "upper",
+    "since": null,
+    "en": "Converts text to uppercase"
+   },
+   {
+    "name": "VALUE",
+    "slug": "value",
+    "since": null,
+    "en": "Converts a text argument to a number"
+   },
+   {
+    "name": "VALUETOTEXT",
+    "slug": "valuetotext",
+    "since": "2021",
+    "en": "Returns text from any specified value"
+   }
+  ]
+ },
+ "user-defined-functions-that-are-installed-with-add-ins": {
+  "title": "User defined functions that are installed with add-ins",
+  "items": [
+   {
+    "name": "CALL",
+    "slug": "call",
+    "since": null,
+    "en": "Calls a procedure in a dynamic link library or code resource"
+   },
+   {
+    "name": "EUROCONVERT",
+    "slug": "euroconvert",
+    "since": null,
+    "en": "Converts a number to euros, converts a number from euros to a euro member currency, or converts a number from one euro member currency to another by using the euro as an intermediary (triangulation)"
+   },
+   {
+    "name": "REGISTER.ID",
+    "slug": "register-id",
+    "since": null,
+    "en": "Returns the register ID of the specified dynamic link library (DLL) or code resource that has been previously registered"
+   }
+  ]
+ },
+ "web-functions": {
+  "title": "Web functions",
+  "items": [
+   {
+    "name": "ENCODEURL",
+    "slug": "encodeurl",
+    "since": "2013",
+    "en": "Returns a URL-encoded string"
+   },
+   {
+    "name": "FILTERXML",
+    "slug": "filterxml",
+    "since": "2013",
+    "en": "Returns specific data from the XML content by using the specified XPath"
+   },
+   {
+    "name": "WEBSERVICE",
+    "slug": "webservice",
+    "since": "2013",
+    "en": "Returns data from a web service"
+   }
+  ]
+ }
+}

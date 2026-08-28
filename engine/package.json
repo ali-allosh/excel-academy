@@ -1,0 +1,4 @@
+{ "type": "commonjs", "private": true,
+  "main": "excelEngine.cjs",
+  "browser": "excelEngine.cjs",
+  "description": "CommonJS scope override: the repo root sets \"type\":\"module\", but excelEngine.cjs is a UMD script that the browser loads as a plain <script> (window.ExcelEngine) and Node loads with require(). This file makes both interpretations deterministic." }

@@ -1,0 +1,28 @@
+{
+  "name": "excel-academy-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "REST API for Excel Function Academy: catalog, lessons, exercises, auto-grading (same engine as the browser), progress and a CMS.",
+  "engines": { "node": ">=18.17" },
+  "scripts": {
+    "dev": "node --watch src/api.js",
+    "start": "node src/api.js",
+    "prisma:generate": "prisma generate --schema prisma/schema.prisma",
+    "prisma:migrate": "prisma migrate deploy --schema prisma/schema.prisma",
+    "db:seed": "node prisma/seed.js",
+    "test": "node tests/api.test.mjs"
+  },
+  "prisma": { "seed": "node prisma/seed.js" },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": { "prisma": "^5.22.0" }
+}

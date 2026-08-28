@@ -1,0 +1,738 @@
+{
+ "count": 17,
+ "levels": {
+  "1": {
+   "ar": "مبتدئ",
+   "en": "Beginner"
+  },
+  "2": {
+   "ar": "متوسط",
+   "en": "Intermediate"
+  },
+  "3": {
+   "ar": "احترافي",
+   "en": "Advanced"
+  }
+ },
+ "exercises": [
+  {
+   "id": "sum-L1-sales_sum",
+   "function": "sum",
+   "level": 1,
+   "dataset": "sales",
+   "titleAr": "احسب إجمالي مبيعات كل الطلبات من العمود Amount.",
+   "titleEn": "Total the Amount column for every order.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام SUM.",
+   "promptEn": "Write a formula that returns the expected value using SUM.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 62285,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=SUM(sales!H2:H13)",
+    "value": 62285,
+    "mode": "both",
+    "require": [
+     "SUM"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "SUM",
+   "nameAr": "المجموع",
+   "category": "math"
+  },
+  {
+   "id": "sum-L3-sales_sumproduct_mask",
+   "function": "sum",
+   "level": 3,
+   "dataset": "sales",
+   "titleAr": "اجمع فقط الطلبات التي بلغت قيمتُها 5000 أو أكثر، دون استخدام أعمدة مساعدة.",
+   "titleEn": "Sum only the orders whose amount reached 5000, without helper columns.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام SUM.",
+   "promptEn": "Write a formula that returns the expected value using SUM.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 42300,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=SUMPRODUCT((sales!H2:H13>=5000)*sales!H2:H13)",
+    "value": 42300,
+    "mode": "both",
+    "require": [
+     "SUMPRODUCT"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "SUM",
+   "nameAr": "المجموع",
+   "category": "math"
+  },
+  {
+   "id": "if-L1-payroll_active_if_r2",
+   "function": "if",
+   "level": 1,
+   "dataset": "payroll",
+   "titleAr": "في الصف الثاني: أرجِع الراتب الأساسي إذا كان الموظف Active وإلا صفراً.",
+   "titleEn": "For row 2: return the base salary when the employee is Active, otherwise 0.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام IF.",
+   "promptEn": "Write a formula that returns the expected value using IF.",
+   "cells": [
+    {
+     "column": "EmployeeID",
+     "row": 2,
+     "expect": 9500,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=IF(payroll!S2=\"Active\",payroll!E2,0)",
+    "value": 9500,
+    "mode": "both",
+    "require": [
+     "IF"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "IF",
+   "nameAr": "الشرط",
+   "category": "logical"
+  },
+  {
+   "id": "vlookup-L1-payroll_vlookup_rate",
+   "function": "vlookup",
+   "level": 1,
+   "dataset": "payroll",
+   "titleAr": "اجلب نسبة الضريبة الخاصة بدرجة الموظف في الصف الثاني من جدول taxrates.",
+   "titleEn": "Fetch the tax rate for the grade of row 2 from the taxrates table.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام VLOOKUP.",
+   "promptEn": "Write a formula that returns the expected value using VLOOKUP.",
+   "cells": [
+    {
+     "column": "EmployeeID",
+     "row": 2,
+     "expect": 0.22,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=VLOOKUP(payroll!D2,taxrates!A2:D6,3,FALSE)",
+    "value": 0.22,
+    "mode": "both",
+    "require": [
+     "VLOOKUP"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "VLOOKUP",
+   "nameAr": "البحث الرأسي",
+   "category": "lookup"
+  },
+  {
+   "id": "vlookup-L3-gradekey_vlookup72",
+   "function": "vlookup",
+   "level": 3,
+   "dataset": "gradekey",
+   "titleAr": "حدِّد حرف التقدير لعلامة 72 باستخدام VLOOKUP التقريبي (الجدول مرتب تصاعدياً).",
+   "titleEn": "Resolve the letter grade for a score of 72 with approximate VLOOKUP (ascending bands).",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام VLOOKUP.",
+   "promptEn": "Write a formula that returns the expected value using VLOOKUP.",
+   "cells": [
+    {
+     "column": "MinScore",
+     "row": 2,
+     "expect": "B",
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=VLOOKUP(72,gradekey!A2:C7,2,TRUE)",
+    "value": "B",
+    "mode": "both",
+    "require": [
+     "VLOOKUP"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "VLOOKUP",
+   "nameAr": "البحث الرأسي",
+   "category": "lookup"
+  },
+  {
+   "id": "xlookup-L2-payroll_xlookup_ot",
+   "function": "xlookup",
+   "level": 2,
+   "dataset": "payroll",
+   "titleAr": "أرجِع بدل العمل الإضافي للموظف E-105 باستخدام XLOOKUP.",
+   "titleEn": "Return the overtime pay of employee E-105 with XLOOKUP.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام XLOOKUP.",
+   "promptEn": "Write a formula that returns the expected value using XLOOKUP.",
+   "cells": [
+    {
+     "column": "EmployeeID",
+     "row": 2,
+     "expect": 8859.38,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=XLOOKUP(\"E-105\",payroll!A2:A11,payroll!O2:O11)",
+    "value": 8859.38,
+    "mode": "both",
+    "require": [
+     "XLOOKUP"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "XLOOKUP",
+   "nameAr": "البحث والمقارنة",
+   "category": "lookup"
+  },
+  {
+   "id": "index-L2-payroll_indexmatch_net",
+   "function": "index",
+   "level": 2,
+   "dataset": "payroll",
+   "titleAr": "بواسطة INDEX وMATCH فقط، احصل على صافي راتب E-108.",
+   "titleEn": "Using INDEX and MATCH only, get the net pay of E-108.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام INDEX.",
+   "promptEn": "Write a formula that returns the expected value using INDEX.",
+   "cells": [
+    {
+     "column": "EmployeeID",
+     "row": 2,
+     "expect": 5248,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=INDEX(payroll!R2:R11,MATCH(\"E-108\",payroll!A2:A11,0))",
+    "value": 5248,
+    "mode": "both",
+    "require": [
+     "INDEX",
+     "MATCH"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "INDEX",
+   "nameAr": "الفهرس",
+   "category": "lookup"
+  },
+  {
+   "id": "match-L1-gradekey_match85",
+   "function": "match",
+   "level": 1,
+   "dataset": "gradekey",
+   "titleAr": "في أي صف داخل gradekey!A2:A7 توجد القيمة 85؟",
+   "titleEn": "Which row of gradekey!A2:A7 holds 85?",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام MATCH.",
+   "promptEn": "Write a formula that returns the expected value using MATCH.",
+   "cells": [
+    {
+     "column": "MinScore",
+     "row": 2,
+     "expect": 5,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=MATCH(85,gradekey!A2:A7,0)",
+    "value": 5,
+    "mode": "both",
+    "require": [
+     "MATCH"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "MATCH",
+   "nameAr": "المطابقة",
+   "category": "lookup"
+  },
+  {
+   "id": "match-L3-payroll_name_xmatch",
+   "function": "match",
+   "level": 3,
+   "dataset": "payroll",
+   "titleAr": "استخدم XMATCH لإيجاد موضع الموظف E-105 في عمود المعرّفات.",
+   "titleEn": "Use XMATCH to locate employee E-105 in the id column.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام MATCH.",
+   "promptEn": "Write a formula that returns the expected value using MATCH.",
+   "cells": [
+    {
+     "column": "EmployeeID",
+     "row": 2,
+     "expect": 5,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=XMATCH(\"E-105\",payroll!A2:A11)",
+    "value": 5,
+    "mode": "both",
+    "require": [
+     "XMATCH"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "MATCH",
+   "nameAr": "المطابقة",
+   "category": "lookup"
+  },
+  {
+   "id": "sumifs-L2-sales_sumifs_central_laptop",
+   "function": "sumifs",
+   "level": 2,
+   "dataset": "sales",
+   "titleAr": "ما إجمالي مبيعات Laptop في منطقة Central؟",
+   "titleEn": "Total Laptop sales in the Central region.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام SUMIFS.",
+   "promptEn": "Write a formula that returns the expected value using SUMIFS.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 22400,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=SUMIFS(sales!H2:H13,sales!C2:C13,\"Central\",sales!D2:D13,\"Laptop\")",
+    "value": 22400,
+    "mode": "both",
+    "require": [
+     "SUMIFS"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "SUMIFS",
+   "nameAr": "مجموع بشروط متعددة",
+   "category": "math"
+  },
+  {
+   "id": "countifs-L2-sales_countifs_qty",
+   "function": "countifs",
+   "level": 2,
+   "dataset": "sales",
+   "titleAr": "كم عدد الطلبات التي كميةُها 4 أو أكثر وسعرُ وحدتها أكبر من 3000؟",
+   "titleEn": "Count orders with Qty >= 4 and unit price above 3000.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام COUNTIFS.",
+   "promptEn": "Write a formula that returns the expected value using COUNTIFS.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 1,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=COUNTIFS(sales!F2:F13,\">=4\",sales!G2:G13,\">3000\")",
+    "value": 1,
+    "mode": "both",
+    "require": [
+     "COUNTIFS"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "COUNTIFS",
+   "nameAr": "العدّ بشروط متعددة",
+   "category": "statistical"
+  },
+  {
+   "id": "averageifs-L2-payroll_avg_hours_active",
+   "function": "averageifs",
+   "level": 2,
+   "dataset": "payroll",
+   "titleAr": "احسب متوسط ساعات العمل الفعلية للموظفين النشطين (منزلتان عشريتان).",
+   "titleEn": "Average the hours worked for Active employees (2 decimals).",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام AVERAGEIFS.",
+   "promptEn": "Write a formula that returns the expected value using AVERAGEIFS.",
+   "cells": [
+    {
+     "column": "EmployeeID",
+     "row": 2,
+     "expect": 8.98,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=ROUND(AVERAGEIFS(payroll!J2:J11,payroll!S2:S11,\"Active\"),2)",
+    "value": 8.98,
+    "mode": "both",
+    "require": [
+     "AVERAGEIFS"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "AVERAGEIFS",
+   "nameAr": "المتوسط بشروط",
+   "category": "statistical"
+  },
+  {
+   "id": "filter-L2-sales_filter_ge5000",
+   "function": "filter",
+   "level": 2,
+   "dataset": "sales",
+   "titleAr": "استخرج معرّفات الطلبات التي بلغت قيمتُها 5000 ثم عُدّها بـ COUNTA.",
+   "titleEn": "Spill the order ids whose amount reached 5000 and count them with COUNTA.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام FILTER.",
+   "promptEn": "Write a formula that returns the expected value using FILTER.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 5,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=COUNTA(FILTER(sales!A2:A13,sales!H2:H13>=5000))",
+    "value": 5,
+    "mode": "both",
+    "require": [
+     "FILTER",
+     "COUNTA"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "FILTER",
+   "nameAr": "التصفية",
+   "category": "lookup"
+  },
+  {
+   "id": "sort-L3-sales_large1",
+   "function": "sort",
+   "level": 3,
+   "dataset": "sales",
+   "titleAr": "رتّب الطلبات تنازلياً حسب المبلغ ثم أرجِع أعلى مبلغ عبر INDEX.",
+   "titleEn": "Sort orders by amount descending, then return the top amount with INDEX.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام SORT.",
+   "promptEn": "Write a formula that returns the expected value using SORT.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 12800,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=INDEX(SORT(sales!A2:H13,8,-1),1,8)",
+    "value": 12800,
+    "mode": "both",
+    "require": [
+     "INDEX",
+     "SORT"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "SORT",
+   "nameAr": "الفرز",
+   "category": "lookup"
+  },
+  {
+   "id": "unique-L1-sales_unique_reps",
+   "function": "unique",
+   "level": 1,
+   "dataset": "sales",
+   "titleAr": "اكتب قائمة المندوبين دون تكرار مفصولة بـ | باستخدام TEXTJOIN وUNIQUE.",
+   "titleEn": "Join the distinct reps with TEXTJOIN and UNIQUE using | as a separator.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام UNIQUE.",
+   "promptEn": "Write a formula that returns the expected value using UNIQUE.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": "Nadia|Faisal|Omar|Layla",
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=TEXTJOIN(\"|\",TRUE,UNIQUE(sales!E2:E13))",
+    "value": "Nadia|Faisal|Omar|Layla",
+    "mode": "both",
+    "require": [
+     "TEXTJOIN",
+     "UNIQUE"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "UNIQUE",
+   "nameAr": "القيم الفريدة",
+   "category": "lookup"
+  },
+  {
+   "id": "unique-L2-sales_unique_count",
+   "function": "unique",
+   "level": 2,
+   "dataset": "sales",
+   "titleAr": "كم عدد المندوبين المختلفين في جدول المبيعات؟",
+   "titleEn": "How many distinct reps appear in the sales table?",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام UNIQUE.",
+   "promptEn": "Write a formula that returns the expected value using UNIQUE.",
+   "cells": [
+    {
+     "column": "OrderID",
+     "row": 2,
+     "expect": 4,
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=ROWS(UNIQUE(sales!E2:E13))",
+    "value": 4,
+    "mode": "both",
+    "require": [
+     "UNIQUE",
+     "ROWS"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "UNIQUE",
+   "nameAr": "القيم الفريدة",
+   "category": "lookup"
+  },
+  {
+   "id": "textjoin-L1-textlab_join_brands",
+   "function": "textjoin",
+   "level": 1,
+   "dataset": "textlab",
+   "titleAr": "الصق العلامات التجارية في العمود Brand بفاصلة شرطة (-).",
+   "titleEn": "Join the Brand column with a dash as the delimiter.",
+   "promptAr": "اكتب معادلة تُرجِع القيمة المتوقعة في الخلية المستهدفة باستخدام TEXTJOIN.",
+   "promptEn": "Write a formula that returns the expected value using TEXTJOIN.",
+   "cells": [
+    {
+     "column": "SKU",
+     "row": 2,
+     "expect": "BR-BR-GH-GH-BR",
+     "mode": "formula"
+    }
+   ],
+   "answer": {
+    "formula": "=TEXTJOIN(\"-\",TRUE,textlab!B2:B6)",
+    "value": "BR-BR-GH-GH-BR",
+    "mode": "both",
+    "require": [
+     "TEXTJOIN"
+    ],
+    "explainAr": "engine+python agree; derived from data/datasets/index.json",
+    "explainEn": "engine+python agree; derived from data/datasets/index.json"
+   },
+   "hintsAr": [
+    "حدّد نطاق البيانات كاملاً من صف العناوين التالي.",
+    "تأكد من مطابقة الأطوال بين النطاقات."
+   ],
+   "hintsEn": [
+    "Cover the full data range, starting below the header row.",
+    "Keep every range the same height."
+   ],
+   "solutionAr": "الحل النموذجي في الأسفل، وهناك طرق أخرى صحيحة.",
+   "solutionEn": "A reference solution is shown; other correct routes earn full marks.",
+   "tolerance": 0.02,
+   "functionName": "TEXTJOIN",
+   "nameAr": "لصق النصوص",
+   "category": "text"
+  }
+ ]
+}

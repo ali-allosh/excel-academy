@@ -1,0 +1,158 @@
+/**
+ * Prisma schema for Excel Function Academy.
+ *
+ * The catalog tables are *projections of the generated seed* (seed/*.json): the seed files stay
+ * the reviewable source of truth in git, `prisma db seed` copies them into Postgres, and the CMS
+ * edits rows in Postgres. That way a content edit never has to touch the repository.
+ *
+ * Bilingual text is stored as JSON ({ar, en}) because every visible string in the product is
+ * bilingual and the UI must never fall back to a missing translation silently.
+ */
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String    @id @default(cuid())
+  email        String    @unique
+  passwordHash String
+  name         String
+  role         Role      @default(USER)
+  createdAt    DateTime  @default(now())
+  progress     Progress[]
+  attempts     Attempt[]
+  lessons      Lesson[]  @relation("LessonAuthor")
+}
+
+enum Role {
+  USER
+  AUTHOR
+  ADMIN
+}
+
+model Category {
+  id          String   @id
+  nameAr      String
+  nameEn      String
+  descAr      String?
+  descEn      String?
+  emoji       String?
+  color       String?
+  msAnchor    String?
+  sortOrder   Int      @default(0)
+  functions   Function[]
+}
+
+model Function {
+  id             String    @id
+  name           String
+  nameAr         String
+  canonicalCat   String
+  categories     String[]
+  level          Int
+  levels         Int[]
+  since          String?
+  isDynamicArray Boolean   @default(false)
+  isPreview      Boolean   @default(false)
+  summaryAr      String
+  summaryEn      String
+  machineTranslated Boolean @default(false)
+  supported      Boolean   @default(true)
+  reasonAr       String?
+  reasonEn       String?
+  msSlug         String?
+  msUrl          String?
+  tags           String[]
+  hasContent     Boolean   @default(false)
+  category       Category  @relation(fields: [canonicalCat], references: [id], onDelete: Cascade)
+  lessons        Lesson[]
+  exercises      Exercise[]
+  progress       Progress[]
+  updatedAt      DateTime  @updatedAt
+  createdAt      DateTime  @default(now())
+
+  @@index([canonicalCat, level])
+  @@index([name])
+  @@index([nameAr])
+}
+
+model Lesson {
+  id        String   @id @default(cuid())
+  functionId String
+  level     Int      // 1 | 2 | 3
+  goalAr    String
+  goalEn    String
+  body      Json     // { examples: [...], params: [...] }
+  published Boolean  @default(false)
+  authorId  String?
+  author    User?    @relation("LessonAuthor", fields: [authorId], references: [id])
+  function  Function @relation(fields: [functionId], references: [id], onDelete: Cascade)
+
+  @@unique([functionId, level])
+  @@index([published])
+}
+
+model Exercise {
+  id        String   @id
+  functionId String
+  level     Int
+  dataset   String
+  promptAr  String
+  promptEn  String
+  answer    Json     // { formula, value, mode, require[], explainAr, explainEn }
+  function  Function @relation(fields: [functionId], references: [id], onDelete: Cascade)
+  attempts  Attempt[]
+
+  @@index([functionId, level])
+}
+
+/// One graded submission. The graded value is stored so a report can be rebuilt without re-running.
+model Attempt {
+  id         String   @id @default(cuid())
+  userId     String?
+  exerciseId String?
+  formula    String
+  ok         Boolean
+  got        String?
+  expected   String?
+  error      String?
+  durationMs Int?
+  createdAt  DateTime @default(now())
+  user       User?     @relation(fields: [userId], references: [id], onDelete: SetNull)
+  exercise   Exercise? @relation(fields: [exerciseId], references: [id], onDelete: SetNull)
+
+  @@index([userId, createdAt])
+  @@index([exerciseId])
+}
+
+model Progress {
+  id         String   @id @default(cuid())
+  userId     String
+  functionId String
+  level      Int
+  completed  Boolean  @default(false)
+  seconds    Int      @default(0)
+  updatedAt  DateTime @updatedAt
+  user       User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  function   Function @relation(fields: [functionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, functionId, level])
+}
+
+/// Audit trail of catalog refreshes: which command, which version, how many functions changed.
+model RefreshRun {
+  id        String   @id @default(cuid())
+  source    String
+  fetchedAt DateTime
+  total     Int
+  added     Json     @default("[]")
+  removed   Json     @default("[]")
+  renamed   Json     @default("[]")
+  note      String?
+  createdAt DateTime @default(now())
+}

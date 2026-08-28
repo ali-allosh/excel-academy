@@ -1,0 +1,764 @@
+{
+ "generatedBy": "node tools/tests/mkgolden.mjs",
+ "datasets": "data/datasets/index.json (regenerate with: python3 tools/seedgen/ds.py)",
+ "reference": "tools/tests/refcheck.py",
+ "flagshipCount": 13,
+ "flagships": [
+  "SUM",
+  "IF",
+  "VLOOKUP",
+  "XLOOKUP",
+  "INDEX",
+  "MATCH",
+  "SUMIFS",
+  "COUNTIFS",
+  "AVERAGEIFS",
+  "FILTER",
+  "SORT",
+  "UNIQUE",
+  "TEXTJOIN"
+ ],
+ "count": 74,
+ "goldens": [
+  {
+   "id": "payroll_rows",
+   "name": "payroll rows",
+   "sheet": "payroll",
+   "formula": "=COUNTA(payroll!A2:A11)",
+   "expect": 10,
+   "ref": 10,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_active_if_r2",
+   "name": "payroll active if r2",
+   "sheet": "payroll",
+   "formula": "=IF(payroll!S2=\"Active\",payroll!E2,0)",
+   "expect": 9500,
+   "ref": 9500,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_sumproduct_mask",
+   "name": "sales sumproduct mask",
+   "sheet": "sales",
+   "formula": "=SUMPRODUCT((sales!H2:H13>=5000)*sales!H2:H13)",
+   "expect": 42300,
+   "ref": 42300,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_sumifs_dept",
+   "name": "payroll sumifs dept",
+   "sheet": "payroll",
+   "formula": "=SUMIFS(payroll!E2:E11,payroll!C2:C11,\"Operations\")",
+   "expect": 27700,
+   "ref": 27700,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_sum_net",
+   "name": "payroll sum net",
+   "sheet": "payroll",
+   "formula": "=ROUND(SUM(payroll!R2:R11),2)",
+   "expect": 99780.69,
+   "ref": 99780.69,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_avg_hours_active",
+   "name": "payroll avg hours active",
+   "sheet": "payroll",
+   "formula": "=ROUND(AVERAGEIFS(payroll!J2:J11,payroll!S2:S11,\"Active\"),2)",
+   "expect": 8.98,
+   "ref": 8.98,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_median_net",
+   "name": "payroll median net",
+   "sheet": "payroll",
+   "formula": "=ROUND(MEDIAN(payroll!R2:R11),2)",
+   "expect": 8869.92,
+   "ref": 8869.92,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_countifs_hours",
+   "name": "payroll countifs hours",
+   "sheet": "payroll",
+   "formula": "=COUNTIFS(payroll!J2:J11,\">8.5\",payroll!C2:C11,\"Operations\")",
+   "expect": 3,
+   "ref": 3,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_xlookup_ot",
+   "name": "payroll xlookup ot",
+   "sheet": "payroll",
+   "formula": "=XLOOKUP(\"E-105\",payroll!A2:A11,payroll!O2:O11)",
+   "expect": 8859.38,
+   "ref": 8859.38,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_indexmatch_net",
+   "name": "payroll indexmatch net",
+   "sheet": "payroll",
+   "formula": "=INDEX(payroll!R2:R11,MATCH(\"E-108\",payroll!A2:A11,0))",
+   "expect": 5248,
+   "ref": 5248,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_maxifs_it",
+   "name": "payroll maxifs it",
+   "sheet": "payroll",
+   "formula": "=MAXIFS(payroll!J2:J11,payroll!C2:C11,\"IT\",payroll!M2:M11,\">0\")",
+   "expect": 10.25,
+   "ref": 10.25,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_sumproduct_active",
+   "name": "payroll sumproduct active",
+   "sheet": "payroll",
+   "formula": "=SUMPRODUCT((payroll!S2:S11=\"Active\")*payroll!E2:E11)",
+   "expect": 77200,
+   "ref": 77200,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_sumproduct_terminated",
+   "name": "payroll sumproduct terminated",
+   "sheet": "payroll",
+   "formula": "=SUMPRODUCT((payroll!S2:S11<>\"Active\")*payroll!R2:R11)",
+   "expect": 22485.35,
+   "ref": 22485.35,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_hoursworked_r2",
+   "name": "payroll hoursworked r2",
+   "sheet": "payroll",
+   "formula": "=ROUND(payroll!J2,2)",
+   "expect": 8.72,
+   "ref": 8.72,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_mround_hours",
+   "name": "payroll mround hours",
+   "sheet": "payroll",
+   "formula": "=ROUND(MROUND((payroll!H2-payroll!G2)*288/288,5/1440),5)",
+   "expect": 8.71875,
+   "ref": 8.71875,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_vlookup_rate",
+   "name": "payroll vlookup rate",
+   "sheet": "payroll",
+   "formula": "=VLOOKUP(payroll!D2,taxrates!A2:D6,3,FALSE)",
+   "expect": 0.22,
+   "ref": 0.22,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_vlookup_allow",
+   "name": "payroll vlookup allow",
+   "sheet": "payroll",
+   "formula": "=VLOOKUP(payroll!D2,taxrates!A2:D6,4,FALSE)",
+   "expect": 650,
+   "ref": 650,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_tax_identity",
+   "name": "payroll tax identity",
+   "sheet": "payroll",
+   "formula": "=ROUND(SUM(payroll!E2:E11)+SUM(payroll!O2:O11)-SUM(payroll!Q2:Q11),2)",
+   "expect": 99780.69,
+   "ref": 99780.69,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_sum",
+   "name": "sales sum",
+   "sheet": "sales",
+   "formula": "=SUM(sales!H2:H13)",
+   "expect": 62285,
+   "ref": 62285,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_unique_count",
+   "name": "sales unique count",
+   "sheet": "sales",
+   "formula": "=ROWS(UNIQUE(sales!E2:E13))",
+   "expect": 4,
+   "ref": 4,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "payroll_name_xmatch",
+   "name": "payroll name xmatch",
+   "sheet": "payroll",
+   "formula": "=XMATCH(\"E-105\",payroll!A2:A11)",
+   "expect": 5,
+   "ref": 5,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_sumifs_central_laptop",
+   "name": "sales sumifs central laptop",
+   "sheet": "sales",
+   "formula": "=SUMIFS(sales!H2:H13,sales!C2:C13,\"Central\",sales!D2:D13,\"Laptop\")",
+   "expect": 22400,
+   "ref": 22400,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_sumifs_faisal",
+   "name": "sales sumifs faisal",
+   "sheet": "sales",
+   "formula": "=SUMIFS(sales!H2:H13,sales!E2:E13,\"Faisal\")",
+   "expect": 19500,
+   "ref": 19500,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_sumif_retail",
+   "name": "sales sumif retail",
+   "sheet": "sales",
+   "formula": "=SUMIF(sales!K2:K13,\"Retail\",sales!H2:H13)",
+   "expect": 11400,
+   "ref": 11400,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_avgifs_online_margin",
+   "name": "sales avgifs online margin",
+   "sheet": "sales",
+   "formula": "=ROUND(AVERAGEIFS(sales!J2:J13,sales!K2:K13,\"Online\"),4)",
+   "expect": 0.28,
+   "ref": 0.28,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_countifs_qty",
+   "name": "sales countifs qty",
+   "sheet": "sales",
+   "formula": "=COUNTIFS(sales!F2:F13,\">=4\",sales!G2:G13,\">3000\")",
+   "expect": 1,
+   "ref": 1,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_large1",
+   "name": "sales large1",
+   "sheet": "sales",
+   "formula": "=INDEX(SORT(sales!A2:H13,8,-1),1,8)",
+   "expect": 12800,
+   "ref": 12800,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_groupby",
+   "name": "sales groupby",
+   "sheet": "sales",
+   "formula": "=GROUPBY(sales!A2:K13,{3},{8},\"sum\")",
+   "expect": "Central|35900|Northern|11525|Western|8860|Southern|6000",
+   "ref": "Central|35900|Northern|11525|Western|8860|Southern|6000",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_unique_reps",
+   "name": "sales unique reps",
+   "sheet": "sales",
+   "formula": "=TEXTJOIN(\"|\",TRUE,UNIQUE(sales!E2:E13))",
+   "expect": "Nadia|Faisal|Omar|Layla",
+   "ref": "Nadia|Faisal|Omar|Layla",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_filter_ge10000",
+   "name": "sales filter ge10000",
+   "sheet": "sales",
+   "formula": "=COUNTA(FILTER(sales!A2:A13,sales!H2:H13>=10000))",
+   "expect": 1,
+   "ref": 1,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_filter_ge5000",
+   "name": "sales filter ge5000",
+   "sheet": "sales",
+   "formula": "=COUNTA(FILTER(sales!A2:A13,sales!H2:H13>=5000))",
+   "expect": 5,
+   "ref": 5,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_sumproduct_qxpr",
+   "name": "sales sumproduct qxpr",
+   "sheet": "sales",
+   "formula": "=SUMPRODUCT(sales!F2:F13,sales!G2:G13)",
+   "expect": 62285,
+   "ref": 62285,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "sales_mask_sum",
+   "name": "sales mask sum",
+   "sheet": "sales",
+   "formula": "=SUMPRODUCT((sales!H2:H13>=10000)*sales!H2:H13)",
+   "expect": 12800,
+   "ref": 12800,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "employees_edate6",
+   "name": "employees edate6",
+   "sheet": "employees",
+   "formula": "=EDATE(employees!C2,6)",
+   "expect": 43310,
+   "ref": 43310,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "employees_datedif_y",
+   "name": "employees datedif y",
+   "sheet": "employees",
+   "formula": "=DATEDIF(employees!C2,DATE(2024,12,31),\"Y\")",
+   "expect": 6,
+   "ref": 6,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "employees_sumif_bonus_finance",
+   "name": "employees sumif bonus finance",
+   "sheet": "employees",
+   "formula": "=SUMIF(employees!B2:B11,\"Finance\",employees!H2:H11)",
+   "expect": 2110,
+   "ref": 2110,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "employees_eomonth_hire6",
+   "name": "employees eomonth hire6",
+   "sheet": "employees",
+   "formula": "=EOMONTH(employees!C6,1)",
+   "expect": 45688,
+   "ref": 45688,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "employees_sum_salary",
+   "name": "employees sum salary",
+   "sheet": "employees",
+   "formula": "=SUM(employees!D2:D11)",
+   "expect": 94600,
+   "ref": 94600,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "grades_best3_row2",
+   "name": "grades best3 row2",
+   "sheet": "grades",
+   "formula": "=SUM(LARGE(grades!C2:F2,{1,2,3}))",
+   "expect": 253,
+   "ref": 253,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "grades_rank_row2",
+   "name": "grades rank row2",
+   "sheet": "grades",
+   "formula": "=RANK.EQ(grades!I2,grades!I2:I8)",
+   "expect": 4,
+   "ref": 4,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "grades_avg_weighted",
+   "name": "grades avg weighted",
+   "sheet": "grades",
+   "formula": "=ROUND(AVERAGE(grades!I2:I8),2)",
+   "expect": 78.03,
+   "ref": 78.03,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "grades_pass",
+   "name": "grades pass",
+   "sheet": "grades",
+   "formula": "=COUNTIF(grades!K2:K8,\"Pass\")",
+   "expect": 6,
+   "ref": 6,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "grades_fail",
+   "name": "grades fail",
+   "sheet": "grades",
+   "formula": "=COUNTIF(grades!K2:K8,\"Fail\")",
+   "expect": 1,
+   "ref": 1,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "invoices_vat_sum",
+   "name": "invoices vat sum",
+   "sheet": "invoices",
+   "formula": "=ROUND(SUM(invoices!F2:F7),2)",
+   "expect": 11901.98,
+   "ref": 11901.98,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "invoices_vat_from_amount",
+   "name": "invoices vat from amount",
+   "sheet": "invoices",
+   "formula": "=ROUND(SUM(invoices!D2:D7)*0.15,2)",
+   "expect": 11901.98,
+   "ref": 11901.98,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "invoices_overdue_total",
+   "name": "invoices overdue total",
+   "sheet": "invoices",
+   "formula": "=ROUND(SUMIFS(invoices!G2:G7,invoices!J2:J7,\"Overdue\"),2)",
+   "expect": 60720.34,
+   "ref": 60720.34,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "invoices_unpaid_total",
+   "name": "invoices unpaid total",
+   "sheet": "invoices",
+   "formula": "=ROUND(SUMIFS(invoices!G2:G7,invoices!K2:K7,\"No\"),2)",
+   "expect": 74520.34,
+   "ref": 74520.34,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "invoices_max_overdue",
+   "name": "invoices max overdue",
+   "sheet": "invoices",
+   "formula": "=MAX(invoices!I2:I7)",
+   "expect": 30,
+   "ref": 30,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "invoices_eomonth_maxdue",
+   "name": "invoices eomonth maxdue",
+   "sheet": "invoices",
+   "formula": "=EOMONTH(MAX(invoices!H2:H7),1)",
+   "expect": 45412,
+   "ref": 45412,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "loans_pmt",
+   "name": "loans pmt",
+   "sheet": "loans",
+   "formula": "=ROUND(-PMT(loans!D2/12,loans!F2,loans!C2),2)",
+   "expect": 5117.09,
+   "ref": 5117.09,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "loans_ipmt",
+   "name": "loans ipmt",
+   "sheet": "loans",
+   "formula": "=ROUND(-IPMT(loans!D2/12,loans!I2,loans!F2,loans!C2),2)",
+   "expect": 1481.47,
+   "ref": 1481.47,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "loans_ppmt",
+   "name": "loans ppmt",
+   "sheet": "loans",
+   "formula": "=ROUND(-PPMT(loans!D2/12,loans!I2,loans!F2,loans!C2),2)",
+   "expect": 3635.63,
+   "ref": 3635.63,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "loans_total_principal",
+   "name": "loans total principal",
+   "sheet": "loans",
+   "formula": "=SUM(loans!C2:C5)",
+   "expect": 945000,
+   "ref": 945000,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "loans_all_payments",
+   "name": "loans all payments",
+   "sheet": "loans",
+   "formula": "=ROUND(SUMPRODUCT(ABS(loans!H2:H5),loans!F2:F5),2)",
+   "expect": 1255638.24,
+   "ref": 1255638.28,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "loans_nper",
+   "name": "loans nper",
+   "sheet": "loans",
+   "formula": "=ROUND(NPER(loans!D2/12,loans!H2,loans!C2),0)",
+   "expect": 60,
+   "ref": 60,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "inventory_reorder_count",
+   "name": "inventory reorder count",
+   "sheet": "inventory",
+   "formula": "=COUNTIF(inventory!I2:I8,\"Reorder\")",
+   "expect": 3,
+   "ref": 3,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "inventory_stock_value",
+   "name": "inventory stock value",
+   "sheet": "inventory",
+   "formula": "=SUM(inventory!H2:H8)",
+   "expect": 223440,
+   "ref": 223440,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "inventory_jed_value",
+   "name": "inventory jed value",
+   "sheet": "inventory",
+   "formula": "=SUMIFS(inventory!H2:H8,inventory!D2:D8,\"JED\")",
+   "expect": 69180,
+   "ref": 69180,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "inventory_below_reorder_value",
+   "name": "inventory below reorder value",
+   "sheet": "inventory",
+   "formula": "=SUMPRODUCT((inventory!E2:E8<=inventory!F2:F8)*inventory!H2:H8)",
+   "expect": 154260,
+   "ref": 154260,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "inventory_unique_categories",
+   "name": "inventory unique categories",
+   "sheet": "inventory",
+   "formula": "=TEXTJOIN(\"|\",TRUE,UNIQUE(inventory!C2:C8))",
+   "expect": "Accessories|Displays|Computers",
+   "ref": "Accessories|Displays|Computers",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "textlab_brand_first",
+   "name": "textlab brand first",
+   "sheet": "textlab",
+   "formula": "=TEXTBEFORE(textlab!A2,\"-\")",
+   "expect": "BR",
+   "ref": "BR",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "textlab_code_part",
+   "name": "textlab code part",
+   "sheet": "textlab",
+   "formula": "=TEXTBEFORE(TEXTAFTER(textlab!A2,\"-\"),\"-\")",
+   "expect": "014",
+   "ref": "014",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "textlab_color_part",
+   "name": "textlab color part",
+   "sheet": "textlab",
+   "formula": "=TEXTBEFORE(TEXTAFTER(textlab!A2,\"-\",2),\"-\")",
+   "expect": "WHT",
+   "ref": "WHT",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "textlab_price_sum",
+   "name": "textlab price sum",
+   "sheet": "textlab",
+   "formula": "=ROUND(SUM(textlab!G2:G6),2)",
+   "expect": 1026,
+   "ref": 1026,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "textlab_line_sum",
+   "name": "textlab line sum",
+   "sheet": "textlab",
+   "formula": "=ROUND(SUM(textlab!I2:I6),2)",
+   "expect": 12278,
+   "ref": 12278,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "textlab_join_brands",
+   "name": "textlab join brands",
+   "sheet": "textlab",
+   "formula": "=TEXTJOIN(\"-\",TRUE,textlab!B2:B6)",
+   "expect": "BR-BR-GH-GH-BR",
+   "ref": "BR-BR-GH-GH-BR",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "minitable_qty_sum",
+   "name": "minitable qty sum",
+   "sheet": "minitable",
+   "formula": "=SUM(minitable!B2:B6)",
+   "expect": 18,
+   "ref": 18,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "minitable_qty_count",
+   "name": "minitable qty count",
+   "sheet": "minitable",
+   "formula": "=AGGREGATE(2,6,minitable!B2:B6)",
+   "expect": 4,
+   "ref": 4,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "minitable_blank_count",
+   "name": "minitable blank count",
+   "sheet": "minitable",
+   "formula": "=COUNTBLANK(minitable!B2:B6)",
+   "expect": 1,
+   "ref": 1,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "minitable_sumproduct",
+   "name": "minitable sumproduct",
+   "sheet": "minitable",
+   "formula": "=SUMPRODUCT(minitable!B2:B6,minitable!C2:C6)",
+   "expect": 120,
+   "ref": 120,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "gradekey_vlookup72",
+   "name": "gradekey vlookup72",
+   "sheet": "gradekey",
+   "formula": "=VLOOKUP(72,gradekey!A2:C7,2,TRUE)",
+   "expect": "B",
+   "ref": "B",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "gradekey_xlookup_neg",
+   "name": "gradekey xlookup neg",
+   "sheet": "gradekey",
+   "formula": "=XLOOKUP(69.5,gradekey!A2:A7,gradekey!B2:B7,\"none\",-1)",
+   "expect": "C",
+   "ref": "C",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "gradekey_xlookup_pos",
+   "name": "gradekey xlookup pos",
+   "sheet": "gradekey",
+   "formula": "=XLOOKUP(69.5,gradekey!A2:A7,gradekey!B2:B7,\"none\",1)",
+   "expect": "B",
+   "ref": "B",
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  },
+  {
+   "id": "gradekey_match85",
+   "name": "gradekey match85",
+   "sheet": "gradekey",
+   "formula": "=MATCH(85,gradekey!A2:A7,0)",
+   "expect": 5,
+   "ref": 5,
+   "tol": 0.02,
+   "note": "engine+python agree; derived from data/datasets/index.json"
+  }
+ ]
+}
