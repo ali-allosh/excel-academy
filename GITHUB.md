@@ -17,6 +17,20 @@
 
 ---
 
+## 0-أ-٢) إن كان المستودع مرفوعًا بالفعل: 4 ملفات تُحدِّثه (لا أكثر)
+
+| # | الملف | حجمه | ماذا يغيّر |
+|---|---|---|---|
+| 1 | `index.html` | 2,334 B | **جديد** — في جذر المستودع: يحوّل Pages إلى `docs/index.html` مع الحفاظ على المسار |
+| 2 | `404.html` | 2,769 B | **جديد** — يلتقط أي رابط خاطئ/عميق ويعيدك إلى التطبيق |
+| 3 | `README.md` | 13,713 B | أول ما يراه الزائر صار ثلاث خطوات بدل جدول أرقام |
+| 4 | `GITHUB.md` | هذا الملف | يشرح ما تراه بعد الرفع وكيفية تفعيل Pages |
+
+خامسٌ في `pages-root-fix.zip` اسمه `DO-NOT-UPLOAD-read-me-first.txt` — تعليمات، **لا ترفعه**.
+وأحجام الأربعة مذكورة في الجدول؛ الحزمة كلها أقل من 20 kB، وهي 4 ملفات — تحت حدّ الـ100 في رفع المتصفح.
+
+---
+
 ## 0-ب) «Yowza, that’s a lot of files» — حدّ الـ100 ملف في رفع المتصفح
 
 رفعُ المتصفح (Add file → Upload files) يرفض أكثر من 100 ملف في المرّة، والمستودع فيه **103 ملفات**.
@@ -38,6 +52,23 @@
   (≈ 814 KiB)، أي بعيدًا عن حدّ 25 MB لكل ملف.
 - الملفات الكبيرة/الثنائية لا مشكلة فيها هنا، لكن لو أردت تاريخًا نظيفًا فاستخدم git: رفع المتصفح
   يصنع commit لكل دفعة بلا رسائل.
+
+## 0-أ) بعد الرفع: هذه الصفحة ليست التطبيق
+
+صفحة المستودع على GitHub تعرض `README.md` (جدول الأرقام والمزايا) — **وليس التطبيق**. التطبيق يُفتح من
+أحد مكانين فقط:
+
+1. **GitHub Pages** — فعّله: `Settings → Pages → Source: Deploy from a branch → Branch: main → folder: / (root) → Save`
+   ثم بعد نحو دقيقة افتح `https://<اسم-حسابك>.github.io/<اسم-المستودع>/`.
+   الجذر `index.html` في المستودع يحوّل تلقائيًا إلى `docs/index.html`، لذلك **لا يهمّ أي مجلد تختاره**
+   (`/` أو `/docs`) — الاثنان يفتحان نفس التطبيق. هذا الملف مُولَّد من `build_site.py` ومُختبَر.
+2. **من جهازك بلا إنترنت** — افتح `docs/index.html` بنقر مزدوج (أو شغّل `python3 -m http.server` داخل
+   `docs/`). لا تنصيب، لا أوامر، لا CDN.
+
+لو ظهر رابط Pages صفحة `404` بعد التفعيل: الانتظار دقيقة أخرى يحلّها غالبًا (النشر ليس فوريًا)؛ وإن
+استمر فراجع `Actions → pages build and deployment` هل نجح، وهل الفرع `main`.
+
+---
 
 ## 0) الاسم والعنوان (اللذان يظهران أعلى الصفحة)
 
@@ -117,7 +148,7 @@ git push -u origin main
 ```
 ثم: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 `.github/workflows/pages.yml` يعيد بناء CSS وحزمة React، ويتأكد أن `docs/index.html` غير قديم،
-وينشر `docs/` كـ artifact. مع `.github/workflows/ci.yml` تُجرى 7 حِزم اختبارات (777 فحصًا) في كل push.
+وينشر `docs/` كـ artifact. مع `.github/workflows/ci.yml` تُجرى 7 حِزم اختبارات (784 فحصًا) في كل push.
 
 ### ب) بدون Actions إطلاقًا (أسرع)
 نفس أوامر `git push` أعلاه، ثم: **Settings → Pages → Source: Deploy from a branch → `main` → `/docs`**.
@@ -135,7 +166,7 @@ git push -u origin main
 - [x] `docs/` قابل للنشر كما هو: `index.html` مكتفٍ بذاته (813.9 KB، بلا أيّ طلب خارجي باستثناء تضمين الفيديو)،
       `engine.js`، `data/*.json`، `app/`، `api.md`، `.nojekyll`، `404.html`.
 - [x] `npm run check` يمرّ: `docs/index.html is current (833396 bytes)`.
-- [x] `bash tools/run_tests.sh` يمرّ بالكامل (catalog 25 · engine 295 · datasets 185 · core 66 · site 96 · react 42 · api 68).
+- [x] `bash tools/run_tests.sh` يمرّ بالكامل (catalog 25 · engine 295 · datasets 185 · core 66 · site 103 · react 42 · api 68).
 - [x] `scripts/package_zip.py` يعيد توليد الأرشيف ويتحقّق منه (`testzip()` + بنود مطلوبة + بيت التنفيذ لملفات `.sh`).
 - [ ] استبدل `<user>` / `<اسم-حسابك>` في الروابط أعلاه — هذا كل ما يلزم تعديلُه.
 

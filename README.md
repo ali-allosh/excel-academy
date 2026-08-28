@@ -1,18 +1,27 @@
 # Excel Function Academy · أكاديمية دوال إكسل
 
+> ### ▶ افتح التطبيق · Open the app
+> 1. في GitHub: **Settings → Pages → Source: “Deploy from a branch” → Branch: `main` → folder: `/ (root)` → Save**.
+> 2. بعد دقيقة تقريبًا افتح `https://<اسم-حسابك>.github.io/<اسم-المستودع>/` — ستجد التطبيق.
+> 3. بلا إنترنت: نزّل المستودع وافتح الملف `docs/index.html` بنقر مزدوج (لا تنصيب، لا أوامر، لا خادم).
+>
+> **ما تراه الآن هو `README.md` — صفحة وصف المستودع، وليست التطبيق.** التطبيق لا يعمل داخل صفحة GitHub؛
+> يعمل من رابط Pages في الخطوة 2، أو من الملف في الخطوة 3. (الجذر `index.html` في المستودع يتولّى التحويل
+> إلى `docs/index.html`، لذلك لا يهم أي مجلد تختاره في الخطوة 1.)
+
 **Learn every Excel function the way Microsoft classifies them — in Arabic and in English, with a real
 formula engine that grades your answers, one embedded video lesson per level, and auto-graded
 exercises whose model solutions are machine-verified against real data.**
 
 | | |
 |---|---|
-| Live demo | <https://<your-user>.github.io/excel-academy/> (GitHub Pages, no backend needed) |
+| Live demo | the URL from step 2 above — GitHub Pages, no backend needed, no secrets to configure |
 | The app | `docs/index.html` — a **single self-contained file** (814 KB): no CDN, no build, no login, works from `file://` and offline |
 | React app | same features + Zustand + Tailwind (RTL/LTR), served by the Express backend or by Vite (`app/`) |
 | Backend | Express + Prisma (PostgreSQL) REST API — `docs/api.md` documents every route |
 | Catalog | **498 functions** in Microsoft's own 13 categories + a Dynamic-arrays view, re-scrapable from the official page |
 | Simulator | **487 of 498** functions evaluate in the bundled engine (**97.8 %** coverage) |
-| Tests | 7 suites · **777 checks**, all green (`bash tools/run_tests.sh`): catalog 25 · engine 295 · datasets 185 · content 66 · site 96 · react 42 · api 68 |
+| Tests | 7 suites · **784 checks**, all green (`bash tools/run_tests.sh`): catalog 25 · engine 295 · datasets 185 · content 66 · site 103 · react 42 · api 68 |
 | Languages | العربية (RTL) · English (LTR), dark/light theme, preference persisted |
 
 ---
